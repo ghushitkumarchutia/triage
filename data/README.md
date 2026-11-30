@@ -10,7 +10,7 @@ Download `X_train.csv`, `y_train.csv`, `X_test.csv`, and `y_test.csv` from the v
 python -c "from triage.data import verify_checksums; print(verify_checksums())"
 ```
 
-The four digests are recorded in [checksums.json](checksums.json). If a file is missing or fails verification, record the reported reason and replace it with the original download. The test pair has only been checked by digest. Its records are reserved for final evaluation of the frozen release.
+The four digests are recorded in [checksums.json](checksums.json). If a file is missing or fails verification, record the reported reason and replace it with the original download. Reserve the test pair for evaluating a frozen release. The `demo-v1` evaluation accounts for all 657 official IDs. [Published test audit](../artifacts/demo-v1/test_audit.csv)
 
 ## Training preparation
 
