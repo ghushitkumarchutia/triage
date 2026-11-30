@@ -1,0 +1,43 @@
+case_id,description,expected_label,review_preferred
+FS-01,The shared drive opens but the receipts folder is read-only for our whole team.,Fileservice,false
+FS-02,Apaguei sem querer a pasta de relatórios do compartilhamento da equipe. Dá para restaurar a cópia de ontem?,Fileservice,false
+FS-03,"Das Netzlaufwerk Z: lässt sich verbinden, aber beim Kopieren großer Dateien bricht die Übertragung ab.",Fileservice,false
+FS-04,Necesitamos una carpeta compartida para entregar archivos al turno de noche.,Fileservice,false
+FS-05,SMB quota full,Fileservice,false
+GEN-01,Where do contractors go to open an IT request?,Support general,false
+GEN-02,Preciso saber o horário de atendimento da TI aos sábados.,Support general,false
+GEN-03,"Wo sehe ich, ob meine Anfrage beim IT-Helpdesk angekommen ist?",Support general,false
+GEN-04,Registré dos solicitudes por el mismo problema. ¿Pueden cerrar la duplicada?,Support general,false
+GEN-05,Could you share the schedule for new starters' IT orientation?,Support general,false
+SW-01,The drawing editor exits whenever I export a page as PDF.,Software,false
+SW-02,Preciso instalar um editor de imagens aprovado neste computador.,Software,false
+SW-03,"Das Zeichenprogramm meldet beim Start, dass die Lizenz abgelaufen ist.",Software,false
+SW-04,"Después de actualizar, el visor de PDF ya no imprime a doble cara. Otras aplicaciones sí.",Software,false
+SW-05,Need the CSV import plguin enabled in the inventory desktop app.,Software,false
+MS-01,Outlook on the web opens my inbox but the shared mailbox never appears.,O365,false
+MS-02,"No Teams, a gravação da reunião não aparece no chat para os participantes.",O365,false
+MS-03,"In SharePoint können wir die Versionshistorie einer Seite öffnen, aber keine frühere Version wiederherstellen.",O365,false
+MS-04,Una regla de Exchange Online está enviando los mensajes de la sala de reuniones a una carpeta incorrecta.,O365,false
+MS-05,M365 calendar invites arrive an hour early for every attendee.,O365,false
+AD-01,My account is locked in Active Directory after too many sign-in attempts.,Active Directory,false
+AD-02,Incluam minha conta no grupo de domínio usado para entrar no portal interno.,Active Directory,false
+AD-03,Die Rechneranmeldung im Firmennetz verlangt ein neues Domänenkennwort. Ich kann es nicht ändern.,Active Directory,false
+AD-04,La cuenta de dominio del nuevo empleado todavía está deshabilitada. ¿Pueden activarla?,Active Directory,false
+AD-05,Please update the department attribute on my domain account to match my new department.,Active Directory,false
+PC-01,The left USB-C port on my laptop no longer detects any device. The right port works.,Computer-Services,false
+PC-02,A webcam integrada do notebook desapareceu até do Gerenciador de Dispositivos.,Computer-Services,false
+PC-03,Der Büro-PC startet nicht mehr. Beim Einschalten blinkt nur die Statusleuchte.,Computer-Services,false
+PC-04,La batería del portátil baja del 80 % al 0 % en diez minutos.,Computer-Services,false
+PC-05,My docking station stopped detecting both monitors after I moved desks.,Computer-Services,false
+EOL-01,The replacement laptops are in service. Please retire the three old ones and remove them from inventory.,EOL,false
+EOL-02,O fornecedor encerrou o suporte para o scanner antigo. Precisamos registrar a baixa e encaminhá-lo para descarte.,EOL,false
+EOL-03,Dieser Server wurde durch ein neues Gerät ersetzt. Bitte nehmt ihn außer Betrieb und bucht ihn aus dem Anlagenbestand aus.,EOL,false
+EOL-04,Hay que dar de baja cuatro teléfonos corporativos que ya se sustituyeron.,EOL,false
+EOL-05,Please schedule a certified wipe and pickup for the retired branch desktops.,EOL,false
+REV-01,Can't get in.,,true
+REV-02,Seit dem Update geht es nicht mehr.,,true
+REV-03,Não consigo abrir os arquivos e o Teams também não conecta.,,true
+REV-04,El equipo es antiguo y ya no arranca. ¿Conviene repararlo o retirarlo?,,true
+REV-05,"I changed my password, then the network drive stopped opening. My other apps still work.",,true
+REV-06,"The calendar won't load on the meeting-room PC, and the screen keeps going black.",,true
+REV-07,Office is broken again.,,true
