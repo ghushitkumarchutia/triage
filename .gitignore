@@ -1,0 +1,13 @@
+/.venv/
+/data/raw/
+/var/
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+__pycache__/
+*.py[co]
+.ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
