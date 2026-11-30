@@ -1,0 +1,1447 @@
+{
+  "run_id": "demo-v1",
+  "seed": 42,
+  "fold_count": 2,
+  "label_order": [
+    "Fileservice",
+    "Support general",
+    "Software",
+    "O365",
+    "Active Directory",
+    "Computer-Services",
+    "EOL"
+  ],
+  "training_rows": 950,
+  "candidates": {
+    "DummyClassifier": {
+      "model_parameters": {
+        "tfidf": {
+          "analyzer": "char_wb",
+          "ngram_range": [3, 5],
+          "lowercase": true,
+          "min_df": 1,
+          "preprocessor": "triage.data.vectorizer_text"
+        },
+        "classifier": {
+          "constant": null,
+          "random_state": null,
+          "strategy": "most_frequent"
+        }
+      },
+      "fold_macro_f1": [0.07595495694413779, 0.07595495694413779],
+      "mean_macro_f1": 0.07595495694413779,
+      "std_macro_f1": 0.0,
+      "pooled_class_recall": {
+        "Fileservice": 0.0,
+        "Support general": 1.0,
+        "Software": 0.0,
+        "O365": 0.0,
+        "Active Directory": 0.0,
+        "Computer-Services": 0.0,
+        "EOL": 0.0
+      },
+      "minimum_class_recall": 0.0,
+      "selected": false
+    },
+    "MultinomialNB": {
+      "model_parameters": {
+        "tfidf": {
+          "analyzer": "char_wb",
+          "ngram_range": [3, 5],
+          "lowercase": true,
+          "min_df": 1,
+          "preprocessor": "triage.data.vectorizer_text"
+        },
+        "classifier": {
+          "alpha": 1.0,
+          "class_prior": null,
+          "fit_prior": true,
+          "force_alpha": true
+        }
+      },
+      "fold_macro_f1": [0.32480614400572716, 0.3257578511968297],
+      "mean_macro_f1": 0.3252819976012784,
+      "std_macro_f1": 0.00047585359555127327,
+      "pooled_class_recall": {
+        "Fileservice": 0.7696078431372549,
+        "Support general": 0.9912790697674418,
+        "Software": 0.1796875,
+        "O365": 0.024,
+        "Active Directory": 0.0,
+        "Computer-Services": 0.3076923076923077,
+        "EOL": 0.0
+      },
+      "minimum_class_recall": 0.0,
+      "selected": false
+    },
+    "LogisticRegression": {
+      "model_parameters": {
+        "tfidf": {
+          "analyzer": "char_wb",
+          "ngram_range": [3, 5],
+          "lowercase": true,
+          "min_df": 1,
+          "preprocessor": "triage.data.vectorizer_text"
+        },
+        "classifier": {
+          "C": 1.0,
+          "class_weight": null,
+          "dual": false,
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "l1_ratio": 0.0,
+          "max_iter": 1000,
+          "random_state": null,
+          "solver": "lbfgs",
+          "tol": 0.0001,
+          "verbose": 0,
+          "warm_start": false
+        }
+      },
+      "fold_macro_f1": [0.4930565561555721, 0.5062040858341483],
+      "mean_macro_f1": 0.4996303209948602,
+      "std_macro_f1": 0.006573764839288121,
+      "pooled_class_recall": {
+        "Fileservice": 0.8137254901960784,
+        "Support general": 0.9622093023255814,
+        "Software": 0.40625,
+        "O365": 0.304,
+        "Active Directory": 0.13414634146341464,
+        "Computer-Services": 0.5846153846153846,
+        "EOL": 0.0
+      },
+      "minimum_class_recall": 0.0,
+      "selected": true
+    }
+  },
+  "selected_model": "LogisticRegression",
+  "model_selection_order": [
+    "mean_macro_f1",
+    "minimum_class_recall",
+    "MultinomialNB"
+  ],
+  "beats_baseline": true,
+  "minimum_accepted_accuracy": 0.9,
+  "minimum_accepted": 30,
+  "policy_reason": "validation_target_met",
+  "policy": {
+    "mode": "threshold",
+    "threshold": 0.5
+  },
+  "policy_metrics": {
+    "evaluated": 950,
+    "accepted": 406,
+    "correct_accepted": 367,
+    "coverage": 0.42736842105263156,
+    "accepted_accuracy": 0.9039408866995073,
+    "review_count": 544,
+    "review_fraction": 0.5726315789473684,
+    "per_class": {
+      "Fileservice": {
+        "support": 204,
+        "accepted": 137,
+        "coverage": 0.6715686274509803
+      },
+      "Support general": {
+        "support": 344,
+        "accepted": 186,
+        "coverage": 0.5406976744186046
+      },
+      "Software": {
+        "support": 128,
+        "accepted": 26,
+        "coverage": 0.203125
+      },
+      "O365": {
+        "support": 125,
+        "accepted": 18,
+        "coverage": 0.144
+      },
+      "Active Directory": {
+        "support": 82,
+        "accepted": 16,
+        "coverage": 0.1951219512195122
+      },
+      "Computer-Services": {
+        "support": 65,
+        "accepted": 22,
+        "coverage": 0.3384615384615385
+      },
+      "EOL": {
+        "support": 2,
+        "accepted": 1,
+        "coverage": 0.5
+      }
+    }
+  },
+  "threshold_sweep": [
+    {
+      "threshold": 0.0,
+      "qualifies": false,
+      "evaluated": 950,
+      "accepted": 950,
+      "correct_accepted": 636,
+      "coverage": 1.0,
+      "accepted_accuracy": 0.6694736842105263,
+      "review_count": 0,
+      "review_fraction": 0.0,
+      "per_class": {
+        "Fileservice": {
+          "support": 204,
+          "accepted": 204,
+          "coverage": 1.0
+        },
+        "Support general": {
+          "support": 344,
+          "accepted": 344,
+          "coverage": 1.0
+        },
+        "Software": {
+          "support": 128,
+          "accepted": 128,
+          "coverage": 1.0
+        },
+        "O365": {
+          "support": 125,
+          "accepted": 125,
+          "coverage": 1.0
+        },
+        "Active Directory": {
+          "support": 82,
+          "accepted": 82,
+          "coverage": 1.0
+        },
+        "Computer-Services": {
+          "support": 65,
+          "accepted": 65,
+          "coverage": 1.0
+        },
+        "EOL": {
+          "support": 2,
+          "accepted": 2,
+          "coverage": 1.0
+        }
+      }
+    },
+    {
+      "threshold": 0.05,
+      "qualifies": false,
+      "evaluated": 950,
+      "accepted": 950,
+      "correct_accepted": 636,
+      "coverage": 1.0,
+      "accepted_accuracy": 0.6694736842105263,
+      "review_count": 0,
+      "review_fraction": 0.0,
+      "per_class": {
+        "Fileservice": {
+          "support": 204,
+          "accepted": 204,
+          "coverage": 1.0
+        },
+        "Support general": {
+          "support": 344,
+          "accepted": 344,
+          "coverage": 1.0
+        },
+        "Software": {
+          "support": 128,
+          "accepted": 128,
+          "coverage": 1.0
+        },
+        "O365": {
+          "support": 125,
+          "accepted": 125,
+          "coverage": 1.0
+        },
+        "Active Directory": {
+          "support": 82,
+          "accepted": 82,
+          "coverage": 1.0
+        },
+        "Computer-Services": {
+          "support": 65,
+          "accepted": 65,
+          "coverage": 1.0
+        },
+        "EOL": {
+          "support": 2,
+          "accepted": 2,
+          "coverage": 1.0
+        }
+      }
+    },
+    {
+      "threshold": 0.1,
+      "qualifies": false,
+      "evaluated": 950,
+      "accepted": 950,
+      "correct_accepted": 636,
+      "coverage": 1.0,
+      "accepted_accuracy": 0.6694736842105263,
+      "review_count": 0,
+      "review_fraction": 0.0,
+      "per_class": {
+        "Fileservice": {
+          "support": 204,
+          "accepted": 204,
+          "coverage": 1.0
+        },
+        "Support general": {
+          "support": 344,
+          "accepted": 344,
+          "coverage": 1.0
+        },
+        "Software": {
+          "support": 128,
+          "accepted": 128,
+          "coverage": 1.0
+        },
+        "O365": {
+          "support": 125,
+          "accepted": 125,
+          "coverage": 1.0
+        },
+        "Active Directory": {
+          "support": 82,
+          "accepted": 82,
+          "coverage": 1.0
+        },
+        "Computer-Services": {
+          "support": 65,
+          "accepted": 65,
+          "coverage": 1.0
+        },
+        "EOL": {
+          "support": 2,
+          "accepted": 2,
+          "coverage": 1.0
+        }
+      }
+    },
+    {
+      "threshold": 0.15,
+      "qualifies": false,
+      "evaluated": 950,
+      "accepted": 950,
+      "correct_accepted": 636,
+      "coverage": 1.0,
+      "accepted_accuracy": 0.6694736842105263,
+      "review_count": 0,
+      "review_fraction": 0.0,
+      "per_class": {
+        "Fileservice": {
+          "support": 204,
+          "accepted": 204,
+          "coverage": 1.0
+        },
+        "Support general": {
+          "support": 344,
+          "accepted": 344,
+          "coverage": 1.0
+        },
+        "Software": {
+          "support": 128,
+          "accepted": 128,
+          "coverage": 1.0
+        },
+        "O365": {
+          "support": 125,
+          "accepted": 125,
+          "coverage": 1.0
+        },
+        "Active Directory": {
+          "support": 82,
+          "accepted": 82,
+          "coverage": 1.0
+        },
+        "Computer-Services": {
+          "support": 65,
+          "accepted": 65,
+          "coverage": 1.0
+        },
+        "EOL": {
+          "support": 2,
+          "accepted": 2,
+          "coverage": 1.0
+        }
+      }
+    },
+    {
+      "threshold": 0.2,
+      "qualifies": false,
+      "evaluated": 950,
+      "accepted": 950,
+      "correct_accepted": 636,
+      "coverage": 1.0,
+      "accepted_accuracy": 0.6694736842105263,
+      "review_count": 0,
+      "review_fraction": 0.0,
+      "per_class": {
+        "Fileservice": {
+          "support": 204,
+          "accepted": 204,
+          "coverage": 1.0
+        },
+        "Support general": {
+          "support": 344,
+          "accepted": 344,
+          "coverage": 1.0
+        },
+        "Software": {
+          "support": 128,
+          "accepted": 128,
+          "coverage": 1.0
+        },
+        "O365": {
+          "support": 125,
+          "accepted": 125,
+          "coverage": 1.0
+        },
+        "Active Directory": {
+          "support": 82,
+          "accepted": 82,
+          "coverage": 1.0
+        },
+        "Computer-Services": {
+          "support": 65,
+          "accepted": 65,
+          "coverage": 1.0
+        },
+        "EOL": {
+          "support": 2,
+          "accepted": 2,
+          "coverage": 1.0
+        }
+      }
+    },
+    {
+      "threshold": 0.25,
+      "qualifies": false,
+      "evaluated": 950,
+      "accepted": 929,
+      "correct_accepted": 630,
+      "coverage": 0.9778947368421053,
+      "accepted_accuracy": 0.6781485468245425,
+      "review_count": 21,
+      "review_fraction": 0.022105263157894735,
+      "per_class": {
+        "Fileservice": {
+          "support": 204,
+          "accepted": 197,
+          "coverage": 0.9656862745098039
+        },
+        "Support general": {
+          "support": 344,
+          "accepted": 342,
+          "coverage": 0.9941860465116279
+        },
+        "Software": {
+          "support": 128,
+          "accepted": 123,
+          "coverage": 0.9609375
+        },
+        "O365": {
+          "support": 125,
+          "accepted": 124,
+          "coverage": 0.992
+        },
+        "Active Directory": {
+          "support": 82,
+          "accepted": 78,
+          "coverage": 0.9512195121951219
+        },
+        "Computer-Services": {
+          "support": 65,
+          "accepted": 63,
+          "coverage": 0.9692307692307692
+        },
+        "EOL": {
+          "support": 2,
+          "accepted": 2,
+          "coverage": 1.0
+        }
+      }
+    },
+    {
+      "threshold": 0.3,
+      "qualifies": false,
+      "evaluated": 950,
+      "accepted": 844,
+      "correct_accepted": 596,
+      "coverage": 0.888421052631579,
+      "accepted_accuracy": 0.7061611374407583,
+      "review_count": 106,
+      "review_fraction": 0.11157894736842106,
+      "per_class": {
+        "Fileservice": {
+          "support": 204,
+          "accepted": 179,
+          "coverage": 0.8774509803921569
+        },
+        "Support general": {
+          "support": 344,
+          "accepted": 329,
+          "coverage": 0.9563953488372093
+        },
+        "Software": {
+          "support": 128,
+          "accepted": 103,
+          "coverage": 0.8046875
+        },
+        "O365": {
+          "support": 125,
+          "accepted": 110,
+          "coverage": 0.88
+        },
+        "Active Directory": {
+          "support": 82,
+          "accepted": 67,
+          "coverage": 0.8170731707317073
+        },
+        "Computer-Services": {
+          "support": 65,
+          "accepted": 54,
+          "coverage": 0.8307692307692308
+        },
+        "EOL": {
+          "support": 2,
+          "accepted": 2,
+          "coverage": 1.0
+        }
+      }
+    },
+    {
+      "threshold": 0.35,
+      "qualifies": false,
+      "evaluated": 950,
+      "accepted": 716,
+      "correct_accepted": 541,
+      "coverage": 0.7536842105263157,
+      "accepted_accuracy": 0.755586592178771,
+      "review_count": 234,
+      "review_fraction": 0.2463157894736842,
+      "per_class": {
+        "Fileservice": {
+          "support": 204,
+          "accepted": 167,
+          "coverage": 0.8186274509803921
+        },
+        "Support general": {
+          "support": 344,
+          "accepted": 303,
+          "coverage": 0.8808139534883721
+        },
+        "Software": {
+          "support": 128,
+          "accepted": 73,
+          "coverage": 0.5703125
+        },
+        "O365": {
+          "support": 125,
+          "accepted": 84,
+          "coverage": 0.672
+        },
+        "Active Directory": {
+          "support": 82,
+          "accepted": 51,
+          "coverage": 0.6219512195121951
+        },
+        "Computer-Services": {
+          "support": 65,
+          "accepted": 37,
+          "coverage": 0.5692307692307692
+        },
+        "EOL": {
+          "support": 2,
+          "accepted": 1,
+          "coverage": 0.5
+        }
+      }
+    },
+    {
+      "threshold": 0.4,
+      "qualifies": false,
+      "evaluated": 950,
+      "accepted": 586,
+      "correct_accepted": 477,
+      "coverage": 0.6168421052631579,
+      "accepted_accuracy": 0.8139931740614335,
+      "review_count": 364,
+      "review_fraction": 0.3831578947368421,
+      "per_class": {
+        "Fileservice": {
+          "support": 204,
+          "accepted": 153,
+          "coverage": 0.75
+        },
+        "Support general": {
+          "support": 344,
+          "accepted": 262,
+          "coverage": 0.7616279069767442
+        },
+        "Software": {
+          "support": 128,
+          "accepted": 53,
+          "coverage": 0.4140625
+        },
+        "O365": {
+          "support": 125,
+          "accepted": 53,
+          "coverage": 0.424
+        },
+        "Active Directory": {
+          "support": 82,
+          "accepted": 35,
+          "coverage": 0.4268292682926829
+        },
+        "Computer-Services": {
+          "support": 65,
+          "accepted": 29,
+          "coverage": 0.4461538461538462
+        },
+        "EOL": {
+          "support": 2,
+          "accepted": 1,
+          "coverage": 0.5
+        }
+      }
+    },
+    {
+      "threshold": 0.45,
+      "qualifies": false,
+      "evaluated": 950,
+      "accepted": 478,
+      "correct_accepted": 413,
+      "coverage": 0.5031578947368421,
+      "accepted_accuracy": 0.8640167364016736,
+      "review_count": 472,
+      "review_fraction": 0.4968421052631579,
+      "per_class": {
+        "Fileservice": {
+          "support": 204,
+          "accepted": 143,
+          "coverage": 0.7009803921568627
+        },
+        "Support general": {
+          "support": 344,
+          "accepted": 216,
+          "coverage": 0.627906976744186
+        },
+        "Software": {
+          "support": 128,
+          "accepted": 37,
+          "coverage": 0.2890625
+        },
+        "O365": {
+          "support": 125,
+          "accepted": 29,
+          "coverage": 0.232
+        },
+        "Active Directory": {
+          "support": 82,
+          "accepted": 26,
+          "coverage": 0.3170731707317073
+        },
+        "Computer-Services": {
+          "support": 65,
+          "accepted": 26,
+          "coverage": 0.4
+        },
+        "EOL": {
+          "support": 2,
+          "accepted": 1,
+          "coverage": 0.5
+        }
+      }
+    },
+    {
+      "threshold": 0.5,
+      "qualifies": true,
+      "evaluated": 950,
+      "accepted": 406,
+      "correct_accepted": 367,
+      "coverage": 0.42736842105263156,
+      "accepted_accuracy": 0.9039408866995073,
+      "review_count": 544,
+      "review_fraction": 0.5726315789473684,
+      "per_class": {
+        "Fileservice": {
+          "support": 204,
+          "accepted": 137,
+          "coverage": 0.6715686274509803
+        },
+        "Support general": {
+          "support": 344,
+          "accepted": 186,
+          "coverage": 0.5406976744186046
+        },
+        "Software": {
+          "support": 128,
+          "accepted": 26,
+          "coverage": 0.203125
+        },
+        "O365": {
+          "support": 125,
+          "accepted": 18,
+          "coverage": 0.144
+        },
+        "Active Directory": {
+          "support": 82,
+          "accepted": 16,
+          "coverage": 0.1951219512195122
+        },
+        "Computer-Services": {
+          "support": 65,
+          "accepted": 22,
+          "coverage": 0.3384615384615385
+        },
+        "EOL": {
+          "support": 2,
+          "accepted": 1,
+          "coverage": 0.5
+        }
+      }
+    },
+    {
+      "threshold": 0.55,
+      "qualifies": true,
+      "evaluated": 950,
+      "accepted": 335,
+      "correct_accepted": 313,
+      "coverage": 0.3526315789473684,
+      "accepted_accuracy": 0.9343283582089552,
+      "review_count": 615,
+      "review_fraction": 0.6473684210526316,
+      "per_class": {
+        "Fileservice": {
+          "support": 204,
+          "accepted": 128,
+          "coverage": 0.6274509803921569
+        },
+        "Support general": {
+          "support": 344,
+          "accepted": 152,
+          "coverage": 0.4418604651162791
+        },
+        "Software": {
+          "support": 128,
+          "accepted": 16,
+          "coverage": 0.125
+        },
+        "O365": {
+          "support": 125,
+          "accepted": 9,
+          "coverage": 0.072
+        },
+        "Active Directory": {
+          "support": 82,
+          "accepted": 11,
+          "coverage": 0.13414634146341464
+        },
+        "Computer-Services": {
+          "support": 65,
+          "accepted": 19,
+          "coverage": 0.2923076923076923
+        },
+        "EOL": {
+          "support": 2,
+          "accepted": 0,
+          "coverage": 0.0
+        }
+      }
+    },
+    {
+      "threshold": 0.6,
+      "qualifies": true,
+      "evaluated": 950,
+      "accepted": 282,
+      "correct_accepted": 270,
+      "coverage": 0.2968421052631579,
+      "accepted_accuracy": 0.9574468085106383,
+      "review_count": 668,
+      "review_fraction": 0.7031578947368421,
+      "per_class": {
+        "Fileservice": {
+          "support": 204,
+          "accepted": 122,
+          "coverage": 0.5980392156862745
+        },
+        "Support general": {
+          "support": 344,
+          "accepted": 126,
+          "coverage": 0.36627906976744184
+        },
+        "Software": {
+          "support": 128,
+          "accepted": 10,
+          "coverage": 0.078125
+        },
+        "O365": {
+          "support": 125,
+          "accepted": 4,
+          "coverage": 0.032
+        },
+        "Active Directory": {
+          "support": 82,
+          "accepted": 8,
+          "coverage": 0.0975609756097561
+        },
+        "Computer-Services": {
+          "support": 65,
+          "accepted": 12,
+          "coverage": 0.18461538461538463
+        },
+        "EOL": {
+          "support": 2,
+          "accepted": 0,
+          "coverage": 0.0
+        }
+      }
+    },
+    {
+      "threshold": 0.65,
+      "qualifies": true,
+      "evaluated": 950,
+      "accepted": 250,
+      "correct_accepted": 243,
+      "coverage": 0.2631578947368421,
+      "accepted_accuracy": 0.972,
+      "review_count": 700,
+      "review_fraction": 0.7368421052631579,
+      "per_class": {
+        "Fileservice": {
+          "support": 204,
+          "accepted": 118,
+          "coverage": 0.5784313725490197
+        },
+        "Support general": {
+          "support": 344,
+          "accepted": 111,
+          "coverage": 0.3226744186046512
+        },
+        "Software": {
+          "support": 128,
+          "accepted": 7,
+          "coverage": 0.0546875
+        },
+        "O365": {
+          "support": 125,
+          "accepted": 3,
+          "coverage": 0.024
+        },
+        "Active Directory": {
+          "support": 82,
+          "accepted": 4,
+          "coverage": 0.04878048780487805
+        },
+        "Computer-Services": {
+          "support": 65,
+          "accepted": 7,
+          "coverage": 0.1076923076923077
+        },
+        "EOL": {
+          "support": 2,
+          "accepted": 0,
+          "coverage": 0.0
+        }
+      }
+    },
+    {
+      "threshold": 0.7,
+      "qualifies": true,
+      "evaluated": 950,
+      "accepted": 221,
+      "correct_accepted": 216,
+      "coverage": 0.2326315789473684,
+      "accepted_accuracy": 0.9773755656108597,
+      "review_count": 729,
+      "review_fraction": 0.7673684210526316,
+      "per_class": {
+        "Fileservice": {
+          "support": 204,
+          "accepted": 111,
+          "coverage": 0.5441176470588235
+        },
+        "Support general": {
+          "support": 344,
+          "accepted": 99,
+          "coverage": 0.2877906976744186
+        },
+        "Software": {
+          "support": 128,
+          "accepted": 4,
+          "coverage": 0.03125
+        },
+        "O365": {
+          "support": 125,
+          "accepted": 1,
+          "coverage": 0.008
+        },
+        "Active Directory": {
+          "support": 82,
+          "accepted": 4,
+          "coverage": 0.04878048780487805
+        },
+        "Computer-Services": {
+          "support": 65,
+          "accepted": 2,
+          "coverage": 0.03076923076923077
+        },
+        "EOL": {
+          "support": 2,
+          "accepted": 0,
+          "coverage": 0.0
+        }
+      }
+    },
+    {
+      "threshold": 0.75,
+      "qualifies": true,
+      "evaluated": 950,
+      "accepted": 195,
+      "correct_accepted": 192,
+      "coverage": 0.20526315789473684,
+      "accepted_accuracy": 0.9846153846153847,
+      "review_count": 755,
+      "review_fraction": 0.7947368421052632,
+      "per_class": {
+        "Fileservice": {
+          "support": 204,
+          "accepted": 110,
+          "coverage": 0.5392156862745098
+        },
+        "Support general": {
+          "support": 344,
+          "accepted": 80,
+          "coverage": 0.23255813953488372
+        },
+        "Software": {
+          "support": 128,
+          "accepted": 2,
+          "coverage": 0.015625
+        },
+        "O365": {
+          "support": 125,
+          "accepted": 0,
+          "coverage": 0.0
+        },
+        "Active Directory": {
+          "support": 82,
+          "accepted": 3,
+          "coverage": 0.036585365853658534
+        },
+        "Computer-Services": {
+          "support": 65,
+          "accepted": 0,
+          "coverage": 0.0
+        },
+        "EOL": {
+          "support": 2,
+          "accepted": 0,
+          "coverage": 0.0
+        }
+      }
+    },
+    {
+      "threshold": 0.8,
+      "qualifies": true,
+      "evaluated": 950,
+      "accepted": 152,
+      "correct_accepted": 150,
+      "coverage": 0.16,
+      "accepted_accuracy": 0.9868421052631579,
+      "review_count": 798,
+      "review_fraction": 0.84,
+      "per_class": {
+        "Fileservice": {
+          "support": 204,
+          "accepted": 96,
+          "coverage": 0.47058823529411764
+        },
+        "Support general": {
+          "support": 344,
+          "accepted": 54,
+          "coverage": 0.1569767441860465
+        },
+        "Software": {
+          "support": 128,
+          "accepted": 0,
+          "coverage": 0.0
+        },
+        "O365": {
+          "support": 125,
+          "accepted": 0,
+          "coverage": 0.0
+        },
+        "Active Directory": {
+          "support": 82,
+          "accepted": 2,
+          "coverage": 0.024390243902439025
+        },
+        "Computer-Services": {
+          "support": 65,
+          "accepted": 0,
+          "coverage": 0.0
+        },
+        "EOL": {
+          "support": 2,
+          "accepted": 0,
+          "coverage": 0.0
+        }
+      }
+    },
+    {
+      "threshold": 0.85,
+      "qualifies": true,
+      "evaluated": 950,
+      "accepted": 122,
+      "correct_accepted": 122,
+      "coverage": 0.12842105263157894,
+      "accepted_accuracy": 1.0,
+      "review_count": 828,
+      "review_fraction": 0.871578947368421,
+      "per_class": {
+        "Fileservice": {
+          "support": 204,
+          "accepted": 86,
+          "coverage": 0.4215686274509804
+        },
+        "Support general": {
+          "support": 344,
+          "accepted": 36,
+          "coverage": 0.10465116279069768
+        },
+        "Software": {
+          "support": 128,
+          "accepted": 0,
+          "coverage": 0.0
+        },
+        "O365": {
+          "support": 125,
+          "accepted": 0,
+          "coverage": 0.0
+        },
+        "Active Directory": {
+          "support": 82,
+          "accepted": 0,
+          "coverage": 0.0
+        },
+        "Computer-Services": {
+          "support": 65,
+          "accepted": 0,
+          "coverage": 0.0
+        },
+        "EOL": {
+          "support": 2,
+          "accepted": 0,
+          "coverage": 0.0
+        }
+      }
+    },
+    {
+      "threshold": 0.9,
+      "qualifies": true,
+      "evaluated": 950,
+      "accepted": 63,
+      "correct_accepted": 63,
+      "coverage": 0.06631578947368422,
+      "accepted_accuracy": 1.0,
+      "review_count": 887,
+      "review_fraction": 0.9336842105263158,
+      "per_class": {
+        "Fileservice": {
+          "support": 204,
+          "accepted": 59,
+          "coverage": 0.28921568627450983
+        },
+        "Support general": {
+          "support": 344,
+          "accepted": 4,
+          "coverage": 0.011627906976744186
+        },
+        "Software": {
+          "support": 128,
+          "accepted": 0,
+          "coverage": 0.0
+        },
+        "O365": {
+          "support": 125,
+          "accepted": 0,
+          "coverage": 0.0
+        },
+        "Active Directory": {
+          "support": 82,
+          "accepted": 0,
+          "coverage": 0.0
+        },
+        "Computer-Services": {
+          "support": 65,
+          "accepted": 0,
+          "coverage": 0.0
+        },
+        "EOL": {
+          "support": 2,
+          "accepted": 0,
+          "coverage": 0.0
+        }
+      }
+    },
+    {
+      "threshold": 0.95,
+      "qualifies": false,
+      "evaluated": 950,
+      "accepted": 8,
+      "correct_accepted": 8,
+      "coverage": 0.008421052631578947,
+      "accepted_accuracy": 1.0,
+      "review_count": 942,
+      "review_fraction": 0.991578947368421,
+      "per_class": {
+        "Fileservice": {
+          "support": 204,
+          "accepted": 8,
+          "coverage": 0.0392156862745098
+        },
+        "Support general": {
+          "support": 344,
+          "accepted": 0,
+          "coverage": 0.0
+        },
+        "Software": {
+          "support": 128,
+          "accepted": 0,
+          "coverage": 0.0
+        },
+        "O365": {
+          "support": 125,
+          "accepted": 0,
+          "coverage": 0.0
+        },
+        "Active Directory": {
+          "support": 82,
+          "accepted": 0,
+          "coverage": 0.0
+        },
+        "Computer-Services": {
+          "support": 65,
+          "accepted": 0,
+          "coverage": 0.0
+        },
+        "EOL": {
+          "support": 2,
+          "accepted": 0,
+          "coverage": 0.0
+        }
+      }
+    },
+    {
+      "threshold": 1.0,
+      "qualifies": false,
+      "evaluated": 950,
+      "accepted": 0,
+      "correct_accepted": 0,
+      "coverage": 0.0,
+      "accepted_accuracy": null,
+      "review_count": 950,
+      "review_fraction": 1.0,
+      "per_class": {
+        "Fileservice": {
+          "support": 204,
+          "accepted": 0,
+          "coverage": 0.0
+        },
+        "Support general": {
+          "support": 344,
+          "accepted": 0,
+          "coverage": 0.0
+        },
+        "Software": {
+          "support": 128,
+          "accepted": 0,
+          "coverage": 0.0
+        },
+        "O365": {
+          "support": 125,
+          "accepted": 0,
+          "coverage": 0.0
+        },
+        "Active Directory": {
+          "support": 82,
+          "accepted": 0,
+          "coverage": 0.0
+        },
+        "Computer-Services": {
+          "support": 65,
+          "accepted": 0,
+          "coverage": 0.0
+        },
+        "EOL": {
+          "support": 2,
+          "accepted": 0,
+          "coverage": 0.0
+        }
+      }
+    }
+  ],
+  "error_analysis": {
+    "misclassified": 314,
+    "leading_confusions": [
+      {
+        "actual": "O365",
+        "predicted": "Support general",
+        "count": 83
+      },
+      {
+        "actual": "Software",
+        "predicted": "Support general",
+        "count": 68
+      },
+      {
+        "actual": "Active Directory",
+        "predicted": "Support general",
+        "count": 64
+      },
+      {
+        "actual": "Fileservice",
+        "predicted": "Support general",
+        "count": 30
+      },
+      {
+        "actual": "Computer-Services",
+        "predicted": "Support general",
+        "count": 26
+      },
+      {
+        "actual": "Active Directory",
+        "predicted": "Fileservice",
+        "count": 7
+      },
+      {
+        "actual": "Fileservice",
+        "predicted": "Software",
+        "count": 6
+      },
+      {
+        "actual": "Software",
+        "predicted": "Fileservice",
+        "count": 5
+      },
+      {
+        "actual": "Support general",
+        "predicted": "Software",
+        "count": 5
+      },
+      {
+        "actual": "Support general",
+        "predicted": "O365",
+        "count": 4
+      }
+    ],
+    "highest_probability_errors": [
+      {
+        "id": "9792",
+        "fold": 1,
+        "actual": "Active Directory",
+        "predicted": "Support general",
+        "probability": 0.8187158951118665,
+        "known_feature_count": 713,
+        "has_non_ascii_letters": false
+      },
+      {
+        "id": "7678",
+        "fold": 2,
+        "actual": "Active Directory",
+        "predicted": "Support general",
+        "probability": 0.8120770236392096,
+        "known_feature_count": 1017,
+        "has_non_ascii_letters": false
+      },
+      {
+        "id": "4129",
+        "fold": 2,
+        "actual": "Active Directory",
+        "predicted": "Support general",
+        "probability": 0.7634984669606745,
+        "known_feature_count": 969,
+        "has_non_ascii_letters": false
+      },
+      {
+        "id": "4543",
+        "fold": 2,
+        "actual": "Active Directory",
+        "predicted": "Support general",
+        "probability": 0.749649531731406,
+        "known_feature_count": 804,
+        "has_non_ascii_letters": true
+      },
+      {
+        "id": "706",
+        "fold": 1,
+        "actual": "O365",
+        "predicted": "Support general",
+        "probability": 0.7188214490487495,
+        "known_feature_count": 190,
+        "has_non_ascii_letters": false
+      },
+      {
+        "id": "661",
+        "fold": 1,
+        "actual": "O365",
+        "predicted": "Support general",
+        "probability": 0.6722156199128929,
+        "known_feature_count": 186,
+        "has_non_ascii_letters": false
+      },
+      {
+        "id": "606",
+        "fold": 1,
+        "actual": "O365",
+        "predicted": "Support general",
+        "probability": 0.672114820678112,
+        "known_feature_count": 145,
+        "has_non_ascii_letters": false
+      },
+      {
+        "id": "792",
+        "fold": 2,
+        "actual": "Active Directory",
+        "predicted": "Support general",
+        "probability": 0.6375471951868905,
+        "known_feature_count": 197,
+        "has_non_ascii_letters": false
+      },
+      {
+        "id": "507",
+        "fold": 1,
+        "actual": "Active Directory",
+        "predicted": "Support general",
+        "probability": 0.6190968284824026,
+        "known_feature_count": 411,
+        "has_non_ascii_letters": true
+      },
+      {
+        "id": "3834",
+        "fold": 1,
+        "actual": "Active Directory",
+        "predicted": "Support general",
+        "probability": 0.6175744700492551,
+        "known_feature_count": 578,
+        "has_non_ascii_letters": false
+      }
+    ],
+    "eol_errors": [
+      {
+        "id": "3696",
+        "fold": 1,
+        "actual": "EOL",
+        "predicted": "Support general",
+        "probability": 0.5121893652903851,
+        "known_feature_count": 513,
+        "has_non_ascii_letters": false
+      },
+      {
+        "id": "13861",
+        "fold": 2,
+        "actual": "EOL",
+        "predicted": "Software",
+        "probability": 0.31068578731580365,
+        "known_feature_count": 188,
+        "has_non_ascii_letters": false
+      }
+    ],
+    "highest_probability_errors_with_non_ascii_letters": [
+      {
+        "id": "4543",
+        "fold": 2,
+        "actual": "Active Directory",
+        "predicted": "Support general",
+        "probability": 0.749649531731406,
+        "known_feature_count": 804,
+        "has_non_ascii_letters": true
+      },
+      {
+        "id": "507",
+        "fold": 1,
+        "actual": "Active Directory",
+        "predicted": "Support general",
+        "probability": 0.6190968284824026,
+        "known_feature_count": 411,
+        "has_non_ascii_letters": true
+      },
+      {
+        "id": "1037",
+        "fold": 2,
+        "actual": "O365",
+        "predicted": "Support general",
+        "probability": 0.5208727513927672,
+        "known_feature_count": 136,
+        "has_non_ascii_letters": true
+      },
+      {
+        "id": "1286",
+        "fold": 2,
+        "actual": "O365",
+        "predicted": "Support general",
+        "probability": 0.49315266212892656,
+        "known_feature_count": 158,
+        "has_non_ascii_letters": true
+      },
+      {
+        "id": "8058",
+        "fold": 1,
+        "actual": "Software",
+        "predicted": "Support general",
+        "probability": 0.4730171985489036,
+        "known_feature_count": 80,
+        "has_non_ascii_letters": true
+      },
+      {
+        "id": "2878",
+        "fold": 1,
+        "actual": "Software",
+        "predicted": "Support general",
+        "probability": 0.47153561551009837,
+        "known_feature_count": 281,
+        "has_non_ascii_letters": true
+      },
+      {
+        "id": "7160",
+        "fold": 1,
+        "actual": "O365",
+        "predicted": "Support general",
+        "probability": 0.4418763189104467,
+        "known_feature_count": 707,
+        "has_non_ascii_letters": true
+      },
+      {
+        "id": "779",
+        "fold": 2,
+        "actual": "Active Directory",
+        "predicted": "Support general",
+        "probability": 0.4267450937119773,
+        "known_feature_count": 147,
+        "has_non_ascii_letters": true
+      },
+      {
+        "id": "1036",
+        "fold": 1,
+        "actual": "Active Directory",
+        "predicted": "Support general",
+        "probability": 0.4181653091282231,
+        "known_feature_count": 170,
+        "has_non_ascii_letters": true
+      },
+      {
+        "id": "2720",
+        "fold": 2,
+        "actual": "Fileservice",
+        "predicted": "Support general",
+        "probability": 0.4158882912804963,
+        "known_feature_count": 143,
+        "has_non_ascii_letters": true
+      }
+    ],
+    "text_screen": "The non-ASCII letter screen is an aid for multilingual review."
+  }
+}

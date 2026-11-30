@@ -1,0 +1,87 @@
+{
+  "run_id": "demo-v1",
+  "model": "LogisticRegression",
+  "model_parameters": {
+    "tfidf": {
+      "analyzer": "char_wb",
+      "ngram_range": [3, 5],
+      "lowercase": true,
+      "min_df": 1,
+      "preprocessor": "triage.data.vectorizer_text"
+    },
+    "classifier": {
+      "C": 1.0,
+      "class_weight": null,
+      "dual": false,
+      "fit_intercept": true,
+      "intercept_scaling": 1,
+      "l1_ratio": 0.0,
+      "max_iter": 1000,
+      "random_state": null,
+      "solver": "lbfgs",
+      "tol": 0.0001,
+      "verbose": 0,
+      "warm_start": false
+    }
+  },
+  "pipeline_sha256": "63fd19bc04f03c0745b14e2128d3074ab802e126b93630d0d9f1cf4930e99596",
+  "seed": 42,
+  "fold_count": 2,
+  "input_checksums": {
+    "X_train.csv": "0a79f0c2f95fcdb407f24b2c0ad7f7d1",
+    "y_train.csv": "90876921486a26a67bc1976da87305d9"
+  },
+  "software_versions": {
+    "python": "3.14.10",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0",
+    "pandas": "3.1.1",
+    "threadpoolctl": "3.8.0",
+    "narwhals": "2.29.0"
+  },
+  "label_order": [
+    "Fileservice",
+    "Support general",
+    "Software",
+    "O365",
+    "Active Directory",
+    "Computer-Services",
+    "EOL"
+  ],
+  "routing_map": {
+    "Fileservice": {
+      "display_name": "File Services",
+      "department": "Infrastructure Support"
+    },
+    "Support general": {
+      "display_name": "General Support",
+      "department": "IT Service Desk"
+    },
+    "Software": {
+      "display_name": "Software",
+      "department": "Application Support"
+    },
+    "O365": {
+      "display_name": "Office 365",
+      "department": "Collaboration Support"
+    },
+    "Active Directory": {
+      "display_name": "Active Directory",
+      "department": "Identity and Access"
+    },
+    "Computer-Services": {
+      "display_name": "Computer Services",
+      "department": "Endpoint Support"
+    },
+    "EOL": {
+      "display_name": "End of Life",
+      "department": "Asset Lifecycle"
+    }
+  },
+  "policy": {
+    "mode": "threshold",
+    "threshold": 0.5
+  }
+}
