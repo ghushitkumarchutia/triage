@@ -105,10 +105,9 @@ def _read_csv(
     return frame
 
 
-def load_csv_pair(
-    features_path: Path, labels_path: Path, *, expected_rows: int
+def _load_csv_pair(
+    features_path: Path, labels_path: Path, expected_rows: int, expected: dict[str, str]
 ) -> pd.DataFrame:
-    expected = _expected_checksums()
     features = _read_csv(
         features_path,
         _verified_bytes(features_path, expected[features_path.name]),
@@ -138,15 +137,36 @@ def load_csv_pair(
     return features.merge(labels, on="id", validate="one_to_one")
 
 
-def load_training_data(raw_dir: Path = RAW_DIR) -> pd.DataFrame:
-    features, labels = _TRAINING_FILES
-    return load_csv_pair(
-        raw_dir / features, raw_dir / labels, expected_rows=_TRAINING_ROWS
+def load_csv_pair(
+    features_path: Path, labels_path: Path, *, expected_rows: int
+) -> pd.DataFrame:
+    return _load_csv_pair(
+        features_path, labels_path, expected_rows, _expected_checksums()
     )
+
+
+def load_training_inputs(
+    raw_dir: Path = RAW_DIR,
+) -> tuple[pd.DataFrame, dict[str, str]]:
+    features, labels = _TRAINING_FILES
+    expected = _expected_checksums()
+    checksums = {name: expected[name] for name in _TRAINING_FILES}
+    tickets = _load_csv_pair(
+        raw_dir / features, raw_dir / labels, _TRAINING_ROWS, checksums
+    )
+    return tickets, checksums
+
+
+def load_training_data(raw_dir: Path = RAW_DIR) -> pd.DataFrame:
+    return load_training_inputs(raw_dir)[0]
 
 
 def clean_text(text: str) -> str:
     return text.strip()
+
+
+def vectorizer_text(text: str) -> str:
+    return clean_text(text).lower()
 
 
 def normalize_text(text: str) -> str:
