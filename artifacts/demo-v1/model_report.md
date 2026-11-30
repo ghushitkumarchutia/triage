@@ -76,4 +76,14 @@ In the official test, `6336` had source label Active Directory and was classifie
 
 In the clear fictional cases, `MS-01` had source label O365 and was classified as Support general at 49.10%. It was deferred for review.
 
-The training set contained only two distinct EOL descriptions. The validation target applies to aggregate routing on the training folds. Similar templates can persist after exact-match filtering. This dataset represents one service desk.
+The 90% accepted-accuracy target applies to aggregate routing on the training folds. The unseen-text subset achieved 88.61%. The training set contained only two distinct EOL descriptions, and official EOL recall was zero. All 58 official EOL descriptions matched normalized training text, leaving the unseen subset with zero EOL support. Similar templates can persist after exact-match filtering. The dataset covers one service desk, which limits evidence for performance at other desks.
+
+## Clean-checkout reproduction
+
+A clean checkout of commit `3261446` ran on macOS 27.2.1 arm64 with CPython 3.14.10 and SQLite 3.53.4. Pip 26.3 installed the 117 dependencies from cached wheels into a fresh virtual environment. Its `pip freeze` output matched the checked-in requirements, and all four Zenodo v2 CSV checksums matched. [Frozen dependencies](../../requirements.txt) · [Data checksums](../../data/checksums.json)
+
+Training under `repro-demo-v1` selected `LogisticRegression` with the same 0.50 cutoff, two stratified folds, and seed 42. The training audit, candidate fold macro F1 scores, and held-out routing counts matched `demo-v1`. The published test tables come from the frozen `demo-v1` evaluation.
+
+The two pipelines agreed on the classifier labels, known-feature counts, and routing decisions for all 42 fixed fictional descriptions. All 294 class probabilities matched exactly. The comparison used `rtol=1e-10` and `atol=1e-12`, with a maximum absolute difference of **0**. The rebuilt predictions also matched the recorded fictional-case results. To repeat the comparison, load both releases with `load_release`, score the fixed descriptions with `score_texts`, align probabilities by the manifest's label order, and compare them at those tolerances. [Prediction functions](../../triage/predict.py) · [Fixed cases](../../tests/original_cases.csv)
+
+In the live demo, `REV-02` auto-routed to IT Service Desk at 50.18%. A review selected Software and assigned Application Support. After a Streamlit process restart, the temporary database retained the original prediction and the saved review. The dashboard showed 657 official tickets, 530 unseen-text tickets, and the official confusion matrix. The clean environment passed all 45 automated tests.
