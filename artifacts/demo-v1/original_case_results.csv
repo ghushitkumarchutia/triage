@@ -1,0 +1,43 @@
+case_id,classifier_label,classifier_probability,known_feature_count,predicted_label,score,suggested_team,assigned_label,assigned_team,disposition,review_reason
+FS-01,Fileservice,0.3726896984309254,122,Fileservice,0.3726896984309254,Infrastructure Support,,,needs_review,below_threshold
+FS-02,Fileservice,0.2962334705718759,153,Fileservice,0.2962334705718759,Infrastructure Support,,,needs_review,below_threshold
+FS-03,Support general,0.28750785873591456,144,Support general,0.28750785873591456,IT Service Desk,,,needs_review,below_threshold
+FS-04,Fileservice,0.30709387043460035,142,Fileservice,0.30709387043460035,Infrastructure Support,,,needs_review,below_threshold
+FS-05,Support general,0.28919211899619224,10,Support general,0.28919211899619224,IT Service Desk,,,needs_review,below_threshold
+GEN-01,Support general,0.26815981545199014,75,Support general,0.26815981545199014,IT Service Desk,,,needs_review,below_threshold
+GEN-02,Support general,0.22146680357252982,85,Support general,0.22146680357252982,IT Service Desk,,,needs_review,below_threshold
+GEN-03,Support general,0.32263702152843726,86,Support general,0.32263702152843726,IT Service Desk,,,needs_review,below_threshold
+GEN-04,Support general,0.2469050517231951,119,Support general,0.2469050517231951,IT Service Desk,,,needs_review,below_threshold
+GEN-05,Support general,0.27609225504531576,98,Support general,0.27609225504531576,IT Service Desk,,,needs_review,below_threshold
+SW-01,Support general,0.26965838776144535,76,Support general,0.26965838776144535,IT Service Desk,,,needs_review,below_threshold
+SW-02,Support general,0.30055009673610006,133,Support general,0.30055009673610006,IT Service Desk,,,needs_review,below_threshold
+SW-03,Software,0.25853275228441447,88,Software,0.25853275228441447,Application Support,,,needs_review,below_threshold
+SW-04,Support general,0.2515405772322322,107,Support general,0.2515405772322322,IT Service Desk,,,needs_review,below_threshold
+SW-05,Support general,0.24449885821504172,95,Support general,0.24449885821504172,IT Service Desk,,,needs_review,below_threshold
+MS-01,Support general,0.49097340811636303,115,Support general,0.49097340811636303,IT Service Desk,,,needs_review,below_threshold
+MS-02,Support general,0.23541543067846124,109,Support general,0.23541543067846124,IT Service Desk,,,needs_review,below_threshold
+MS-03,Software,0.2694251838368669,183,Software,0.2694251838368669,Application Support,,,needs_review,below_threshold
+MS-04,O365,0.2533265927555501,163,O365,0.2533265927555501,Collaboration Support,,,needs_review,below_threshold
+MS-05,Support general,0.26058625766031523,99,Support general,0.26058625766031523,IT Service Desk,,,needs_review,below_threshold
+AD-01,Software,0.2844684196358823,128,Software,0.2844684196358823,Application Support,,,needs_review,below_threshold
+AD-02,Support general,0.26112021689969817,116,Support general,0.26112021689969817,IT Service Desk,,,needs_review,below_threshold
+AD-03,Support general,0.30523857501364515,144,Support general,0.30523857501364515,IT Service Desk,,,needs_review,below_threshold
+AD-04,Support general,0.29308278332239474,122,Support general,0.29308278332239474,IT Service Desk,,,needs_review,below_threshold
+AD-05,Support general,0.41485442631990715,138,Support general,0.41485442631990715,IT Service Desk,,,needs_review,below_threshold
+PC-01,Support general,0.25019676234361593,123,Support general,0.25019676234361593,IT Service Desk,,,needs_review,below_threshold
+PC-02,Support general,0.31605220140088447,118,Support general,0.31605220140088447,IT Service Desk,,,needs_review,below_threshold
+PC-03,Support general,0.35984173019179005,117,Support general,0.35984173019179005,IT Service Desk,,,needs_review,below_threshold
+PC-04,Support general,0.29293741862363,45,Support general,0.29293741862363,IT Service Desk,,,needs_review,below_threshold
+PC-05,Support general,0.27600988780518854,127,Support general,0.27600988780518854,IT Service Desk,,,needs_review,below_threshold
+EOL-01,Support general,0.27420005898752703,176,Support general,0.27420005898752703,IT Service Desk,,,needs_review,below_threshold
+EOL-02,Software,0.2401752188108244,171,Software,0.2401752188108244,Application Support,,,needs_review,below_threshold
+EOL-03,Support general,0.3313965146299554,168,Support general,0.3313965146299554,IT Service Desk,,,needs_review,below_threshold
+EOL-04,Support general,0.3310468025851631,76,Support general,0.3310468025851631,IT Service Desk,,,needs_review,below_threshold
+EOL-05,Support general,0.34695084530882214,127,Support general,0.34695084530882214,IT Service Desk,,,needs_review,below_threshold
+REV-01,Support general,0.33972685113708506,15,Support general,0.33972685113708506,IT Service Desk,,,needs_review,below_threshold
+REV-02,Support general,0.5018316306375412,53,Support general,0.5018316306375412,IT Service Desk,Support general,IT Service Desk,auto_routed,
+REV-03,Support general,0.379097448474989,95,Support general,0.379097448474989,IT Service Desk,,,needs_review,below_threshold
+REV-04,Support general,0.36009895442931367,86,Support general,0.36009895442931367,IT Service Desk,,,needs_review,below_threshold
+REV-05,Active Directory,0.2417978378395533,148,Active Directory,0.2417978378395533,Identity and Access,,,needs_review,below_threshold
+REV-06,Support general,0.2948593949759013,101,Support general,0.2948593949759013,IT Service Desk,,,needs_review,below_threshold
+REV-07,Support general,0.32185312340058425,42,Support general,0.32185312340058425,IT Service Desk,,,needs_review,below_threshold

@@ -1,0 +1,658 @@
+id,category_truth,training_id_overlap,training_text_overlap,evaluable,exclusion_reason,classifier_label,classifier_probability,known_feature_count,predicted_label,score,suggested_team,assigned_label,assigned_team,disposition,review_reason
+830,Support general,False,False,True,,Support general,0.5358732539605661,121,Support general,0.5358732539605661,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1030,Fileservice,False,False,True,,Support general,0.2860214388944437,112,Support general,0.2860214388944437,IT Service Desk,,,needs_review,below_threshold
+1184,Software,False,False,True,,Support general,0.44752435451137856,106,Support general,0.44752435451137856,IT Service Desk,,,needs_review,below_threshold
+5570,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+4585,Fileservice,False,False,True,,Fileservice,0.9383689513017164,488,Fileservice,0.9383689513017164,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+6936,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+655,Software,False,False,True,,Support general,0.5027444358614243,214,Support general,0.5027444358614243,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1114,Support general,False,True,True,,Support general,0.6148661940642661,254,Support general,0.6148661940642661,IT Service Desk,Support general,IT Service Desk,auto_routed,
+736,Support general,False,False,True,,Support general,0.6647775361043947,151,Support general,0.6647775361043947,IT Service Desk,Support general,IT Service Desk,auto_routed,
+688,Fileservice,False,True,True,,Fileservice,0.8220976375448974,184,Fileservice,0.8220976375448974,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+1360,Computer-Services,False,False,True,,Computer-Services,0.5942223972122253,152,Computer-Services,0.5942223972122253,Endpoint Support,Computer-Services,Endpoint Support,auto_routed,
+979,Active Directory,False,False,True,,Support general,0.3809788571928092,91,Support general,0.3809788571928092,IT Service Desk,,,needs_review,below_threshold
+900,Support general,False,False,True,,Support general,0.5969075592808226,107,Support general,0.5969075592808226,IT Service Desk,Support general,IT Service Desk,auto_routed,
+680,Support general,False,False,True,,Support general,0.7446482826003831,148,Support general,0.7446482826003831,IT Service Desk,Support general,IT Service Desk,auto_routed,
+9439,Support general,False,False,True,,Support general,0.9222036276380182,838,Support general,0.9222036276380182,IT Service Desk,Support general,IT Service Desk,auto_routed,
+761,Support general,False,True,True,,Support general,0.7654411878821201,184,Support general,0.7654411878821201,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1126,Support general,False,False,True,,Support general,0.5797588917566991,145,Support general,0.5797588917566991,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1299,Support general,False,False,True,,Support general,0.6680003785710739,144,Support general,0.6680003785710739,IT Service Desk,Support general,IT Service Desk,auto_routed,
+5984,Active Directory,False,False,True,,Active Directory,0.4322374138485444,227,Active Directory,0.4322374138485444,Identity and Access,,,needs_review,below_threshold
+1018,Software,False,False,True,,Software,0.3965474907436978,113,Software,0.3965474907436978,Application Support,,,needs_review,below_threshold
+3626,Support general,False,False,True,,Support general,0.8496523227894387,1016,Support general,0.8496523227894387,IT Service Desk,Support general,IT Service Desk,auto_routed,
+544,Support general,False,False,True,,Support general,0.8781792771006385,1156,Support general,0.8781792771006385,IT Service Desk,Support general,IT Service Desk,auto_routed,
+8983,Support general,False,False,True,,Support general,0.2867317082765874,128,Support general,0.2867317082765874,IT Service Desk,,,needs_review,below_threshold
+8966,Fileservice,False,False,True,,Fileservice,0.8858592996605904,486,Fileservice,0.8858592996605904,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+1236,Software,False,False,True,,Software,0.33957328830177014,107,Software,0.33957328830177014,Application Support,,,needs_review,below_threshold
+11374,Fileservice,False,False,True,,Fileservice,0.9569404951647854,495,Fileservice,0.9569404951647854,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+1162,O365,False,False,True,,O365,0.32306623044074567,241,O365,0.32306623044074567,Collaboration Support,,,needs_review,below_threshold
+1379,Support general,False,False,True,,Support general,0.43871694095875635,154,Support general,0.43871694095875635,IT Service Desk,,,needs_review,below_threshold
+6823,Support general,False,False,True,,Support general,0.8423383707409451,926,Support general,0.8423383707409451,IT Service Desk,Support general,IT Service Desk,auto_routed,
+10268,Fileservice,False,False,True,,Fileservice,0.9692980420292296,365,Fileservice,0.9692980420292296,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+1051,O365,False,False,True,,Support general,0.46727881377546365,100,Support general,0.46727881377546365,IT Service Desk,,,needs_review,below_threshold
+1129,Support general,False,False,True,,Support general,0.5606564681066137,251,Support general,0.5606564681066137,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1208,Support general,False,False,True,,Support general,0.46943537104606886,201,Support general,0.46943537104606886,IT Service Desk,,,needs_review,below_threshold
+1026,O365,False,False,True,,O365,0.5107034537767073,131,O365,0.5107034537767073,Collaboration Support,O365,Collaboration Support,auto_routed,
+5095,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+1399,Active Directory,False,False,True,,Support general,0.3058400040290162,212,Support general,0.3058400040290162,IT Service Desk,,,needs_review,below_threshold
+801,Support general,False,False,True,,Support general,0.6871373541642638,239,Support general,0.6871373541642638,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1430,Active Directory,False,False,True,,Support general,0.4937024487987733,250,Support general,0.4937024487987733,IT Service Desk,,,needs_review,below_threshold
+6001,Support general,False,False,True,,Support general,0.8326591939848542,1330,Support general,0.8326591939848542,IT Service Desk,Support general,IT Service Desk,auto_routed,
+5791,Fileservice,False,False,True,,Fileservice,0.9293470262584573,593,Fileservice,0.9293470262584573,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+6023,Fileservice,False,False,True,,Fileservice,0.9706870399145414,396,Fileservice,0.9706870399145414,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+1403,Fileservice,False,False,True,,Fileservice,0.6216549325707261,47,Fileservice,0.6216549325707261,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+1355,O365,False,False,True,,O365,0.6290958921955194,88,O365,0.6290958921955194,Collaboration Support,O365,Collaboration Support,auto_routed,
+8316,Fileservice,False,False,True,,Fileservice,0.9605197459545161,357,Fileservice,0.9605197459545161,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+11554,Support general,False,False,True,,Support general,0.9309949860392147,800,Support general,0.9309949860392147,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1132,Support general,False,False,True,,Support general,0.7266527202450442,135,Support general,0.7266527202450442,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1233,Support general,False,False,True,,Support general,0.546439037502367,111,Support general,0.546439037502367,IT Service Desk,Support general,IT Service Desk,auto_routed,
+828,Software,False,False,True,,Support general,0.4221986884224148,118,Support general,0.4221986884224148,IT Service Desk,,,needs_review,below_threshold
+845,Computer-Services,False,False,True,,Support general,0.5236086905026368,165,Support general,0.5236086905026368,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1400,Active Directory,False,False,True,,Support general,0.530201155536438,157,Support general,0.530201155536438,IT Service Desk,Support general,IT Service Desk,auto_routed,
+692,Fileservice,False,False,True,,Fileservice,0.7901485293593254,190,Fileservice,0.7901485293593254,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+599,Support general,False,True,True,,Support general,0.7654411878821201,184,Support general,0.7654411878821201,IT Service Desk,Support general,IT Service Desk,auto_routed,
+6996,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+1404,Active Directory,False,False,True,,Support general,0.4541923331164632,105,Support general,0.4541923331164632,IT Service Desk,,,needs_review,below_threshold
+11565,Support general,False,False,True,,Support general,0.7972931399023034,908,Support general,0.7972931399023034,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1155,Active Directory,False,False,True,,Support general,0.4490227329991062,265,Support general,0.4490227329991062,IT Service Desk,,,needs_review,below_threshold
+13750,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+1335,O365,False,False,True,,O365,0.632899863688022,115,O365,0.632899863688022,Collaboration Support,O365,Collaboration Support,auto_routed,
+7364,Fileservice,False,True,True,,Fileservice,0.9703260231762058,511,Fileservice,0.9703260231762058,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+607,Support general,False,False,True,,Support general,0.4720278963307595,238,Support general,0.4720278963307595,IT Service Desk,,,needs_review,below_threshold
+8320,Fileservice,False,False,True,,Fileservice,0.8027480302654582,763,Fileservice,0.8027480302654582,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+13779,Fileservice,False,False,True,,Fileservice,0.9158415741498641,615,Fileservice,0.9158415741498641,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+518,Support general,False,True,True,,Support general,0.3872690115234456,212,Support general,0.3872690115234456,IT Service Desk,,,needs_review,below_threshold
+11470,Fileservice,False,False,True,,Fileservice,0.9607499321879048,403,Fileservice,0.9607499321879048,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+1150,Software,False,False,True,,Software,0.5916977631919346,127,Software,0.5916977631919346,Application Support,Software,Application Support,auto_routed,
+911,Support general,False,False,True,,Support general,0.6874236824568993,300,Support general,0.6874236824568993,IT Service Desk,Support general,IT Service Desk,auto_routed,
+4269,Fileservice,False,False,True,,Fileservice,0.9339764436363627,574,Fileservice,0.9339764436363627,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+14020,Fileservice,False,False,True,,Fileservice,0.9458035659228178,517,Fileservice,0.9458035659228178,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+888,Active Directory,False,True,True,,Support general,0.4199354953401511,88,Support general,0.4199354953401511,IT Service Desk,,,needs_review,below_threshold
+908,Software,False,False,True,,Support general,0.3601946446729606,115,Support general,0.3601946446729606,IT Service Desk,,,needs_review,below_threshold
+1055,Software,False,False,True,,Support general,0.29789905152161245,169,Support general,0.29789905152161245,IT Service Desk,,,needs_review,below_threshold
+1310,Computer-Services,False,False,True,,Computer-Services,0.4412487262765213,140,Computer-Services,0.4412487262765213,Endpoint Support,,,needs_review,below_threshold
+594,O365,False,False,True,,Support general,0.48953003970354914,189,Support general,0.48953003970354914,IT Service Desk,,,needs_review,below_threshold
+711,Fileservice,False,True,True,,Fileservice,0.7771234286631383,198,Fileservice,0.7771234286631383,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+4306,Active Directory,False,False,True,,Support general,0.8647879284976187,924,Support general,0.8647879284976187,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1052,Support general,False,False,True,,Support general,0.5925359857152708,193,Support general,0.5925359857152708,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1061,Support general,False,False,True,,Support general,0.5652981050325137,103,Support general,0.5652981050325137,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1063,Support general,False,False,True,,Support general,0.5187251593310765,231,Support general,0.5187251593310765,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1049,Fileservice,False,False,True,,Support general,0.24909386060985983,138,Support general,0.24909386060985983,IT Service Desk,,,needs_review,below_threshold
+1039,Computer-Services,False,False,True,,Computer-Services,0.6059404141835955,122,Computer-Services,0.6059404141835955,Endpoint Support,Computer-Services,Endpoint Support,auto_routed,
+832,O365,False,False,True,,Support general,0.35928604682841575,155,Support general,0.35928604682841575,IT Service Desk,,,needs_review,below_threshold
+5950,Support general,False,False,True,,Support general,0.8726103990719001,1147,Support general,0.8726103990719001,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1197,Computer-Services,False,False,True,,Computer-Services,0.33646524520752596,153,Computer-Services,0.33646524520752596,Endpoint Support,,,needs_review,below_threshold
+763,Support general,False,True,True,,Support general,0.7654411878821201,184,Support general,0.7654411878821201,IT Service Desk,Support general,IT Service Desk,auto_routed,
+766,Support general,False,False,True,,Support general,0.7217620879296167,198,Support general,0.7217620879296167,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1201,Software,False,False,True,,Support general,0.3636325624272805,131,Support general,0.3636325624272805,IT Service Desk,,,needs_review,below_threshold
+11459,Support general,False,False,True,,Support general,0.8144639424431624,1309,Support general,0.8144639424431624,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1265,Active Directory,False,False,True,,Active Directory,0.3221308375570294,157,Active Directory,0.3221308375570294,Identity and Access,,,needs_review,below_threshold
+7892,Support general,False,False,True,,Support general,0.8758264424713862,1161,Support general,0.8758264424713862,IT Service Desk,Support general,IT Service Desk,auto_routed,
+7236,Support general,False,False,True,,Support general,0.8433142138833288,1018,Support general,0.8433142138833288,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1325,O365,False,False,True,,O365,0.5110974262609603,167,O365,0.5110974262609603,Collaboration Support,O365,Collaboration Support,auto_routed,
+635,Support general,False,True,True,,Support general,0.7554570739662496,118,Support general,0.7554570739662496,IT Service Desk,Support general,IT Service Desk,auto_routed,
+895,Software,False,False,True,,Support general,0.30534944078397397,131,Support general,0.30534944078397397,IT Service Desk,,,needs_review,below_threshold
+5843,Fileservice,False,False,True,,Fileservice,0.9349097639989169,425,Fileservice,0.9349097639989169,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+1337,O365,False,False,True,,O365,0.6165109392433038,136,O365,0.6165109392433038,Collaboration Support,O365,Collaboration Support,auto_routed,
+3375,Fileservice,False,False,True,,Fileservice,0.9633085535776456,485,Fileservice,0.9633085535776456,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+817,Support general,False,True,True,,Support general,0.39688122392348024,312,Support general,0.39688122392348024,IT Service Desk,,,needs_review,below_threshold
+9766,Support general,False,False,True,,Support general,0.9255205257016521,849,Support general,0.9255205257016521,IT Service Desk,Support general,IT Service Desk,auto_routed,
+9297,Fileservice,False,True,True,,Fileservice,0.9653955979932548,516,Fileservice,0.9653955979932548,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+5727,Fileservice,False,False,True,,Fileservice,0.974482585510635,373,Fileservice,0.974482585510635,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+1303,Computer-Services,False,False,True,,Computer-Services,0.3298626788194831,123,Computer-Services,0.3298626788194831,Endpoint Support,,,needs_review,below_threshold
+1447,Active Directory,False,False,True,,Active Directory,0.39696812712693247,25,Active Directory,0.39696812712693247,Identity and Access,,,needs_review,below_threshold
+658,Fileservice,False,False,True,,Fileservice,0.8019770623154302,189,Fileservice,0.8019770623154302,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+3479,Support general,False,False,True,,Support general,0.928374936599373,812,Support general,0.928374936599373,IT Service Desk,Support general,IT Service Desk,auto_routed,
+10538,Fileservice,False,False,True,,Fileservice,0.8612368472655995,522,Fileservice,0.8612368472655995,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+1097,O365,False,False,True,,O365,0.5478699033818012,127,O365,0.5478699033818012,Collaboration Support,O365,Collaboration Support,auto_routed,
+6961,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+885,Support general,False,True,True,,Support general,0.6340063781084637,168,Support general,0.6340063781084637,IT Service Desk,Support general,IT Service Desk,auto_routed,
+9029,Fileservice,False,True,True,,Fileservice,0.8782149787488415,502,Fileservice,0.8782149787488415,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+1186,Support general,False,True,True,,Support general,0.8118375824952095,272,Support general,0.8118375824952095,IT Service Desk,Support general,IT Service Desk,auto_routed,
+10358,Support general,False,False,True,,Support general,0.9373726381335548,833,Support general,0.9373726381335548,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1229,Support general,False,False,True,,Support general,0.6563832403931049,111,Support general,0.6563832403931049,IT Service Desk,Support general,IT Service Desk,auto_routed,
+822,Software,False,False,True,,Support general,0.35124189150033247,127,Support general,0.35124189150033247,IT Service Desk,,,needs_review,below_threshold
+5316,Active Directory,False,False,True,,Active Directory,0.48596851718078277,165,Active Directory,0.48596851718078277,Identity and Access,,,needs_review,below_threshold
+1365,Computer-Services,False,False,True,,Computer-Services,0.45856955080588724,144,Computer-Services,0.45856955080588724,Endpoint Support,,,needs_review,below_threshold
+8407,Fileservice,False,False,True,,Fileservice,0.9745809918997618,374,Fileservice,0.9745809918997618,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+1168,Support general,False,False,True,,Software,0.2977107653988112,204,Software,0.2977107653988112,Application Support,,,needs_review,below_threshold
+14058,O365,False,False,True,,Support general,0.3242028189459388,356,Support general,0.3242028189459388,IT Service Desk,,,needs_review,below_threshold
+2939,Fileservice,False,False,True,,Fileservice,0.407109383126537,233,Fileservice,0.407109383126537,Infrastructure Support,,,needs_review,below_threshold
+8682,Active Directory,False,False,True,,Support general,0.8330671516417183,1006,Support general,0.8330671516417183,IT Service Desk,Support general,IT Service Desk,auto_routed,
+9617,Fileservice,False,False,True,,Fileservice,0.973307978151963,413,Fileservice,0.973307978151963,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+11410,Active Directory,False,False,True,,Active Directory,0.30653579081442867,727,Active Directory,0.30653579081442867,Identity and Access,,,needs_review,below_threshold
+10556,Support general,False,False,True,,Support general,0.9256121985870247,831,Support general,0.9256121985870247,IT Service Desk,Support general,IT Service Desk,auto_routed,
+920,Support general,False,False,True,,Support general,0.5665440338049961,156,Support general,0.5665440338049961,IT Service Desk,Support general,IT Service Desk,auto_routed,
+5156,Fileservice,False,False,True,,Fileservice,0.9516610370891165,486,Fileservice,0.9516610370891165,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+936,Support general,False,False,True,,Support general,0.27933889047361865,169,Support general,0.27933889047361865,IT Service Desk,,,needs_review,below_threshold
+1045,Software,False,False,True,,Software,0.4421193524694913,161,Software,0.4421193524694913,Application Support,,,needs_review,below_threshold
+388,Fileservice,False,False,True,,Fileservice,0.9685227587706027,369,Fileservice,0.9685227587706027,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+7548,Fileservice,False,False,True,,Fileservice,0.9662154053776811,447,Fileservice,0.9662154053776811,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+631,Support general,False,False,True,,Support general,0.8156607551846642,175,Support general,0.8156607551846642,IT Service Desk,Support general,IT Service Desk,auto_routed,
+9344,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+1016,Support general,False,True,True,,Support general,0.8118375824952095,272,Support general,0.8118375824952095,IT Service Desk,Support general,IT Service Desk,auto_routed,
+703,O365,False,False,True,,Support general,0.42849568085737644,152,Support general,0.42849568085737644,IT Service Desk,,,needs_review,below_threshold
+799,Support general,False,False,True,,Support general,0.6871373541642638,239,Support general,0.6871373541642638,IT Service Desk,Support general,IT Service Desk,auto_routed,
+677,Support general,False,True,True,,Support general,0.7554570739662496,118,Support general,0.7554570739662496,IT Service Desk,Support general,IT Service Desk,auto_routed,
+772,O365,False,False,True,,O365,0.3762315818917728,182,O365,0.3762315818917728,Collaboration Support,,,needs_review,below_threshold
+1369,O365,False,False,True,,O365,0.651195568565667,142,O365,0.651195568565667,Collaboration Support,O365,Collaboration Support,auto_routed,
+952,Support general,False,False,True,,Support general,0.43794947645595644,124,Support general,0.43794947645595644,IT Service Desk,,,needs_review,below_threshold
+1204,Software,False,False,True,,Software,0.36553090131540084,98,Software,0.36553090131540084,Application Support,,,needs_review,below_threshold
+496,Fileservice,False,False,True,,Fileservice,0.9568614546748138,398,Fileservice,0.9568614546748138,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+788,Active Directory,False,False,True,,Support general,0.32105069249481744,170,Support general,0.32105069249481744,IT Service Desk,,,needs_review,below_threshold
+884,Support general,False,True,True,,Support general,0.6340063781084637,168,Support general,0.6340063781084637,IT Service Desk,Support general,IT Service Desk,auto_routed,
+2118,Support general,False,False,True,,Support general,0.48757367863462486,400,Support general,0.48757367863462486,IT Service Desk,,,needs_review,below_threshold
+1200,Support general,False,True,True,,Support general,0.7201513599012614,109,Support general,0.7201513599012614,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1332,Computer-Services,False,False,True,,Computer-Services,0.5287514841886019,135,Computer-Services,0.5287514841886019,Endpoint Support,Computer-Services,Endpoint Support,auto_routed,
+1066,Support general,False,False,True,,Support general,0.49457548033256477,132,Support general,0.49457548033256477,IT Service Desk,,,needs_review,below_threshold
+800,Support general,False,False,True,,Support general,0.7218984125362686,256,Support general,0.7218984125362686,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1010,O365,False,False,True,,Support general,0.45976326625265257,159,Support general,0.45976326625265257,IT Service Desk,,,needs_review,below_threshold
+970,Active Directory,False,False,True,,Support general,0.24784391468589176,139,Support general,0.24784391468589176,IT Service Desk,,,needs_review,below_threshold
+1202,Support general,False,True,True,,Support general,0.5574746626837158,143,Support general,0.5574746626837158,IT Service Desk,Support general,IT Service Desk,auto_routed,
+720,Support general,False,True,True,,Support general,0.7035178131315487,248,Support general,0.7035178131315487,IT Service Desk,Support general,IT Service Desk,auto_routed,
+587,O365,False,False,True,,Support general,0.4952863045712572,196,Support general,0.4952863045712572,IT Service Desk,,,needs_review,below_threshold
+1262,Fileservice,False,False,True,,Support general,0.41784683229610703,152,Support general,0.41784683229610703,IT Service Desk,,,needs_review,below_threshold
+714,Fileservice,False,False,True,,Fileservice,0.77292491081353,191,Fileservice,0.77292491081353,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+2349,Fileservice,False,False,True,,Fileservice,0.9774267455277053,397,Fileservice,0.9774267455277053,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+387,Fileservice,False,False,True,,Fileservice,0.9734632124744393,357,Fileservice,0.9734632124744393,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+1364,Software,False,False,True,,Support general,0.38014359395227004,125,Support general,0.38014359395227004,IT Service Desk,,,needs_review,below_threshold
+1274,Software,False,False,True,,Software,0.49041553863191684,149,Software,0.49041553863191684,Application Support,,,needs_review,below_threshold
+1358,O365,False,False,True,,O365,0.735947071223691,112,O365,0.735947071223691,Collaboration Support,O365,Collaboration Support,auto_routed,
+1014,Computer-Services,False,False,True,,Support general,0.46485435599804026,125,Support general,0.46485435599804026,IT Service Desk,,,needs_review,below_threshold
+3346,Fileservice,False,False,True,,Fileservice,0.9821823627874149,351,Fileservice,0.9821823627874149,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+643,Support general,False,False,True,,Support general,0.8072499683553925,233,Support general,0.8072499683553925,IT Service Desk,Support general,IT Service Desk,auto_routed,
+10643,Software,False,False,True,,Software,0.27534580086825583,290,Software,0.27534580086825583,Application Support,,,needs_review,below_threshold
+1163,Support general,False,False,True,,Support general,0.43959303956660356,190,Support general,0.43959303956660356,IT Service Desk,,,needs_review,below_threshold
+1170,Software,False,False,True,,Software,0.4789776563231303,167,Software,0.4789776563231303,Application Support,,,needs_review,below_threshold
+1273,Software,False,False,True,,Software,0.46130481065203055,156,Software,0.46130481065203055,Application Support,,,needs_review,below_threshold
+14151,Fileservice,False,False,True,,Fileservice,0.9621424477296597,376,Fileservice,0.9621424477296597,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+1357,O365,False,False,True,,O365,0.5441975220064406,121,O365,0.5441975220064406,Collaboration Support,O365,Collaboration Support,auto_routed,
+1223,O365,False,False,True,,Support general,0.4253654055616073,103,Support general,0.4253654055616073,IT Service Desk,,,needs_review,below_threshold
+329,O365,False,False,True,,Support general,0.4317238609314752,209,Support general,0.4317238609314752,IT Service Desk,,,needs_review,below_threshold
+608,O365,False,False,True,,O365,0.5959017538002094,115,O365,0.5959017538002094,Collaboration Support,O365,Collaboration Support,auto_routed,
+7384,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+10550,O365,False,False,True,,Support general,0.4561921267666552,405,Support general,0.4561921267666552,IT Service Desk,,,needs_review,below_threshold
+8406,Active Directory,False,False,True,,Support general,0.8314908133782617,1033,Support general,0.8314908133782617,IT Service Desk,Support general,IT Service Desk,auto_routed,
+944,Support general,False,False,True,,Software,0.49801385612335974,135,Software,0.49801385612335974,Application Support,,,needs_review,below_threshold
+1266,O365,False,False,True,,Software,0.3730556032550782,140,Software,0.3730556032550782,Application Support,,,needs_review,below_threshold
+8008,Fileservice,False,False,True,,Fileservice,0.9535738939053691,453,Fileservice,0.9535738939053691,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+128,O365,False,False,True,,Support general,0.6587573294209401,175,Support general,0.6587573294209401,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1302,Software,False,False,True,,Support general,0.358013248418002,108,Support general,0.358013248418002,IT Service Desk,,,needs_review,below_threshold
+685,Support general,False,False,True,,Support general,0.6342211213130856,158,Support general,0.6342211213130856,IT Service Desk,Support general,IT Service Desk,auto_routed,
+8571,Fileservice,False,False,True,,Fileservice,0.9604889016572804,369,Fileservice,0.9604889016572804,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+585,O365,False,False,True,,Support general,0.7143571809769663,157,Support general,0.7143571809769663,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1420,Active Directory,False,False,True,,Support general,0.5024544118809731,45,Support general,0.5024544118809731,IT Service Desk,Support general,IT Service Desk,auto_routed,
+856,Support general,False,False,True,,Support general,0.5966819029328164,150,Support general,0.5966819029328164,IT Service Desk,Support general,IT Service Desk,auto_routed,
+861,Software,False,False,True,,O365,0.5118208435952479,131,O365,0.5118208435952479,Collaboration Support,O365,Collaboration Support,auto_routed,
+3239,Fileservice,False,False,True,,Fileservice,0.8617548478518686,521,Fileservice,0.8617548478518686,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+5757,Fileservice,False,False,True,,Fileservice,0.8075745589973813,818,Fileservice,0.8075745589973813,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+994,Computer-Services,False,False,True,,Support general,0.24498533848964257,198,Support general,0.24498533848964257,IT Service Desk,,,needs_review,below_threshold
+9656,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+6661,Computer-Services,False,False,True,,Computer-Services,0.4570737077535532,169,Computer-Services,0.4570737077535532,Endpoint Support,,,needs_review,below_threshold
+5206,Fileservice,False,False,True,,Fileservice,0.9565247714184496,454,Fileservice,0.9565247714184496,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+2870,O365,False,False,True,,O365,0.7103608664064915,67,O365,0.7103608664064915,Collaboration Support,O365,Collaboration Support,auto_routed,
+3450,Fileservice,False,False,True,,Fileservice,0.9691590734383522,463,Fileservice,0.9691590734383522,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+8733,Fileservice,False,False,True,,Fileservice,0.9702528739545057,424,Fileservice,0.9702528739545057,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+9335,Fileservice,False,False,True,,Fileservice,0.9587867158064511,475,Fileservice,0.9587867158064511,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+948,Support general,False,False,True,,Support general,0.639620584023983,185,Support general,0.639620584023983,IT Service Desk,Support general,IT Service Desk,auto_routed,
+593,Fileservice,False,False,True,,O365,0.2888343187245288,152,O365,0.2888343187245288,Collaboration Support,,,needs_review,below_threshold
+821,Software,False,False,True,,Support general,0.3578542609317284,124,Support general,0.3578542609317284,IT Service Desk,,,needs_review,below_threshold
+1090,Fileservice,False,False,True,,Fileservice,0.2836271975899913,97,Fileservice,0.2836271975899913,Infrastructure Support,,,needs_review,below_threshold
+870,Software,False,False,True,,Support general,0.34597549121487003,121,Support general,0.34597549121487003,IT Service Desk,,,needs_review,below_threshold
+11134,Support general,False,False,True,,Support general,0.8879875812748027,1022,Support general,0.8879875812748027,IT Service Desk,Support general,IT Service Desk,auto_routed,
+164,Fileservice,False,True,True,,Fileservice,0.8220976375448974,184,Fileservice,0.8220976375448974,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+10835,Support general,False,False,True,,Support general,0.8289402550422595,974,Support general,0.8289402550422595,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1322,Support general,False,False,True,,Support general,0.687301052426249,302,Support general,0.687301052426249,IT Service Desk,Support general,IT Service Desk,auto_routed,
+261,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+422,O365,False,False,True,,O365,0.35483083358001694,187,O365,0.35483083358001694,Collaboration Support,,,needs_review,below_threshold
+798,Computer-Services,False,False,True,,O365,0.2934173646760666,166,O365,0.2934173646760666,Collaboration Support,,,needs_review,below_threshold
+120,Fileservice,False,False,True,,Fileservice,0.9764843960773348,355,Fileservice,0.9764843960773348,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+9523,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+9636,Support general,False,False,True,,Support general,0.8299919827641251,1329,Support general,0.8299919827641251,IT Service Desk,Support general,IT Service Desk,auto_routed,
+9883,Support general,False,False,True,,Support general,0.8401384628427884,1298,Support general,0.8401384628427884,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1141,Support general,False,True,True,,Support general,0.8118375824952095,272,Support general,0.8118375824952095,IT Service Desk,Support general,IT Service Desk,auto_routed,
+8802,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+8060,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+601,O365,False,False,True,,O365,0.4673632118619818,118,O365,0.4673632118619818,Collaboration Support,,,needs_review,below_threshold
+262,Fileservice,False,False,True,,Fileservice,0.9559844580523666,492,Fileservice,0.9559844580523666,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+1227,Support general,False,False,True,,Support general,0.449299854322342,163,Support general,0.449299854322342,IT Service Desk,,,needs_review,below_threshold
+1094,Active Directory,False,False,True,,Support general,0.3256060344422244,112,Support general,0.3256060344422244,IT Service Desk,,,needs_review,below_threshold
+8705,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+5807,Support general,False,False,True,,Support general,0.5122889110762491,191,Support general,0.5122889110762491,IT Service Desk,Support general,IT Service Desk,auto_routed,
+740,Support general,False,False,True,,Support general,0.6155907237836958,145,Support general,0.6155907237836958,IT Service Desk,Support general,IT Service Desk,auto_routed,
+966,O365,False,False,True,,O365,0.48232494743327814,190,O365,0.48232494743327814,Collaboration Support,,,needs_review,below_threshold
+1215,O365,False,False,True,,Fileservice,0.29270059263729875,151,Fileservice,0.29270059263729875,Infrastructure Support,,,needs_review,below_threshold
+1042,Support general,False,False,True,,Support general,0.7220316066101671,280,Support general,0.7220316066101671,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1085,Software,False,False,True,,Software,0.3280104509494151,113,Software,0.3280104509494151,Application Support,,,needs_review,below_threshold
+707,O365,False,False,True,,Support general,0.7217692079946767,193,Support general,0.7217692079946767,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1079,O365,False,False,True,,O365,0.4141179054715389,117,O365,0.4141179054715389,Collaboration Support,,,needs_review,below_threshold
+10806,Fileservice,False,False,True,,Fileservice,0.8924390117319003,490,Fileservice,0.8924390117319003,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+7065,Fileservice,False,False,True,,Fileservice,0.9314111381799726,465,Fileservice,0.9314111381799726,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+3940,Fileservice,False,False,True,,Fileservice,0.9793521239243675,380,Fileservice,0.9793521239243675,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+10922,Support general,False,False,True,,Support general,0.9405378410721532,797,Support general,0.9405378410721532,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1343,O365,False,True,True,,O365,0.6542990643421935,100,O365,0.6542990643421935,Collaboration Support,O365,Collaboration Support,auto_routed,
+1323,Computer-Services,False,False,True,,Support general,0.3339827100950076,123,Support general,0.3339827100950076,IT Service Desk,,,needs_review,below_threshold
+10601,Support general,False,False,True,,Support general,0.3539314722341402,127,Support general,0.3539314722341402,IT Service Desk,,,needs_review,below_threshold
+9872,Support general,False,False,True,,Support general,0.8394402213033813,868,Support general,0.8394402213033813,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1367,O365,False,True,True,,O365,0.7858159897426642,85,O365,0.7858159897426642,Collaboration Support,O365,Collaboration Support,auto_routed,
+13969,Support general,False,False,True,,Support general,0.9346942887183834,769,Support general,0.9346942887183834,IT Service Desk,Support general,IT Service Desk,auto_routed,
+641,Support general,False,False,True,,Support general,0.7653452953869657,189,Support general,0.7653452953869657,IT Service Desk,Support general,IT Service Desk,auto_routed,
+9569,Software,False,False,True,,Software,0.45738855575075016,317,Software,0.45738855575075016,Application Support,,,needs_review,below_threshold
+663,Fileservice,False,True,True,,Fileservice,0.8220976375448974,184,Fileservice,0.8220976375448974,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+752,Support general,False,False,True,,Support general,0.6978964856604204,184,Support general,0.6978964856604204,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1179,Support general,False,False,True,,Support general,0.7049236708975787,285,Support general,0.7049236708975787,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1177,Active Directory,False,True,True,,Support general,0.35385847362447825,115,Support general,0.35385847362447825,IT Service Desk,,,needs_review,below_threshold
+962,Active Directory,False,False,True,,Support general,0.5777301962458634,132,Support general,0.5777301962458634,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1156,Computer-Services,False,False,True,,O365,0.2843917163509796,144,O365,0.2843917163509796,Collaboration Support,,,needs_review,below_threshold
+8181,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+1406,Active Directory,False,False,True,,Support general,0.45907071186603954,91,Support general,0.45907071186603954,IT Service Desk,,,needs_review,below_threshold
+9139,Fileservice,False,False,True,,Fileservice,0.9618088671394295,448,Fileservice,0.9618088671394295,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+297,Support general,False,False,True,,Support general,0.8615211742696876,1073,Support general,0.8615211742696876,IT Service Desk,Support general,IT Service Desk,auto_routed,
+10866,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+1304,Computer-Services,False,False,True,,Computer-Services,0.3759173201306331,111,Computer-Services,0.3759173201306331,Endpoint Support,,,needs_review,below_threshold
+615,Fileservice,False,True,True,,Fileservice,0.8220976375448974,184,Fileservice,0.8220976375448974,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+1429,Active Directory,False,False,True,,Active Directory,0.5471352250801047,202,Active Directory,0.5471352250801047,Identity and Access,Active Directory,Identity and Access,auto_routed,
+1228,Support general,False,False,True,,Support general,0.511253657526319,103,Support general,0.511253657526319,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1095,Computer-Services,False,False,True,,Computer-Services,0.3108273405023653,109,Computer-Services,0.3108273405023653,Endpoint Support,,,needs_review,below_threshold
+8380,Support general,False,False,True,,Support general,0.8247937301356549,1316,Support general,0.8247937301356549,IT Service Desk,Support general,IT Service Desk,auto_routed,
+5291,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+1238,Fileservice,False,True,True,,Fileservice,0.7591455625009588,197,Fileservice,0.7591455625009588,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+776,Support general,False,False,True,,Support general,0.5763865688265549,240,Support general,0.5763865688265549,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1106,O365,False,False,True,,Support general,0.3520409993091854,171,Support general,0.3520409993091854,IT Service Desk,,,needs_review,below_threshold
+151,Support general,False,True,True,,Support general,0.7654411878821201,184,Support general,0.7654411878821201,IT Service Desk,Support general,IT Service Desk,auto_routed,
+7828,Fileservice,False,False,True,,Fileservice,0.9588740744034585,411,Fileservice,0.9588740744034585,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+8817,Support general,False,False,True,,Support general,0.8047643049709969,949,Support general,0.8047643049709969,IT Service Desk,Support general,IT Service Desk,auto_routed,
+825,Active Directory,False,False,True,,Support general,0.37999780653322124,106,Support general,0.37999780653322124,IT Service Desk,,,needs_review,below_threshold
+1082,Active Directory,False,True,True,,Active Directory,0.5006879239532787,162,Active Directory,0.5006879239532787,Identity and Access,Active Directory,Identity and Access,auto_routed,
+1326,O365,False,False,True,,O365,0.5602982054646819,179,O365,0.5602982054646819,Collaboration Support,O365,Collaboration Support,auto_routed,
+786,O365,False,False,True,,O365,0.3586514386276136,166,O365,0.3586514386276136,Collaboration Support,,,needs_review,below_threshold
+1046,Support general,False,False,True,,Software,0.30534612722765814,130,Software,0.30534612722765814,Application Support,,,needs_review,below_threshold
+10355,Support general,False,False,True,,Support general,0.9330944598529625,828,Support general,0.9330944598529625,IT Service Desk,Support general,IT Service Desk,auto_routed,
+2436,Fileservice,False,False,True,,Fileservice,0.8955790710992969,438,Fileservice,0.8955790710992969,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+938,Support general,False,False,True,,Support general,0.3992351197510259,84,Support general,0.3992351197510259,IT Service Desk,,,needs_review,below_threshold
+1123,Support general,False,False,True,,Support general,0.3950614090378308,107,Support general,0.3950614090378308,IT Service Desk,,,needs_review,below_threshold
+7104,Fileservice,False,False,True,,Fileservice,0.953772651161719,407,Fileservice,0.953772651161719,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+10572,Support general,False,False,True,,Support general,0.8442956607659688,902,Support general,0.8442956607659688,IT Service Desk,Support general,IT Service Desk,auto_routed,
+873,Software,False,False,True,,Support general,0.3031167582622606,183,Support general,0.3031167582622606,IT Service Desk,,,needs_review,below_threshold
+432,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+1285,Support general,False,False,True,,Support general,0.6107591179002295,96,Support general,0.6107591179002295,IT Service Desk,Support general,IT Service Desk,auto_routed,
+686,Support general,False,False,True,,Support general,0.7446482826003831,148,Support general,0.7446482826003831,IT Service Desk,Support general,IT Service Desk,auto_routed,
+5710,O365,False,False,True,,O365,0.4813536832710871,146,O365,0.4813536832710871,Collaboration Support,,,needs_review,below_threshold
+8961,Support general,False,False,True,,Support general,0.48064669597352216,76,Support general,0.48064669597352216,IT Service Desk,,,needs_review,below_threshold
+1290,Support general,False,False,True,,Support general,0.3850241890051046,118,Support general,0.3850241890051046,IT Service Desk,,,needs_review,below_threshold
+13953,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+683,Support general,False,True,True,,Support general,0.7554570739662496,118,Support general,0.7554570739662496,IT Service Desk,Support general,IT Service Desk,auto_routed,
+10848,Fileservice,False,False,True,,Fileservice,0.8814426982792796,398,Fileservice,0.8814426982792796,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+847,O365,False,False,True,,Active Directory,0.26241705456428127,143,Active Directory,0.26241705456428127,Identity and Access,,,needs_review,below_threshold
+1071,Fileservice,False,False,True,,Fileservice,0.30755881843372546,133,Fileservice,0.30755881843372546,Infrastructure Support,,,needs_review,below_threshold
+969,Support general,False,False,True,,Support general,0.3895439157056694,97,Support general,0.3895439157056694,IT Service Desk,,,needs_review,below_threshold
+882,Computer-Services,False,False,True,,Support general,0.429445960108703,124,Support general,0.429445960108703,IT Service Desk,,,needs_review,below_threshold
+725,Fileservice,False,True,True,,Fileservice,0.8220976375448974,184,Fileservice,0.8220976375448974,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+6694,Fileservice,False,False,True,,Fileservice,0.5060898854216026,282,Fileservice,0.5060898854216026,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+1002,O365,False,False,True,,O365,0.40637322711117313,123,O365,0.40637322711117313,Collaboration Support,,,needs_review,below_threshold
+731,Fileservice,False,False,True,,Fileservice,0.8093217716730955,184,Fileservice,0.8093217716730955,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+632,O365,False,False,True,,Support general,0.5365947150418382,160,Support general,0.5365947150418382,IT Service Desk,Support general,IT Service Desk,auto_routed,
+5445,Fileservice,False,False,True,,Fileservice,0.9246919985412445,348,Fileservice,0.9246919985412445,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+7362,Support general,False,False,True,,Support general,0.8097518789946947,844,Support general,0.8097518789946947,IT Service Desk,Support general,IT Service Desk,auto_routed,
+7832,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+1306,O365,False,False,True,,O365,0.49159740602643437,162,O365,0.49159740602643437,Collaboration Support,,,needs_review,below_threshold
+6698,Active Directory,False,False,True,,Support general,0.8106735863396183,775,Support general,0.8106735863396183,IT Service Desk,Support general,IT Service Desk,auto_routed,
+10379,Fileservice,False,False,True,,Fileservice,0.8946068139035993,443,Fileservice,0.8946068139035993,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+767,Support general,False,True,True,,Support general,0.7554570739662496,118,Support general,0.7554570739662496,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1203,Support general,False,False,True,,Support general,0.673058972015057,146,Support general,0.673058972015057,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1419,O365,False,False,True,,Support general,0.4476621382537786,58,Support general,0.4476621382537786,IT Service Desk,,,needs_review,below_threshold
+1376,Support general,False,True,True,,Support general,0.7250426024861218,136,Support general,0.7250426024861218,IT Service Desk,Support general,IT Service Desk,auto_routed,
+6004,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+2842,Support general,False,False,True,,Support general,0.7899441586286899,836,Support general,0.7899441586286899,IT Service Desk,Support general,IT Service Desk,auto_routed,
+5331,Support general,False,False,True,,Support general,0.9405378410721532,797,Support general,0.9405378410721532,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1418,Active Directory,False,False,True,,Software,0.2787492367542207,36,Software,0.2787492367542207,Application Support,,,needs_review,below_threshold
+816,Support general,False,False,True,,Support general,0.6491342718759963,136,Support general,0.6491342718759963,IT Service Desk,Support general,IT Service Desk,auto_routed,
+741,Fileservice,False,True,True,,Fileservice,0.8220976375448974,184,Fileservice,0.8220976375448974,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+813,Support general,False,False,True,,Support general,0.45646751295958427,97,Support general,0.45646751295958427,IT Service Desk,,,needs_review,below_threshold
+3779,Support general,False,False,True,,Support general,0.8235024358100361,936,Support general,0.8235024358100361,IT Service Desk,Support general,IT Service Desk,auto_routed,
+2824,Support general,False,False,True,,Support general,0.9053831992799057,897,Support general,0.9053831992799057,IT Service Desk,Support general,IT Service Desk,auto_routed,
+782,Active Directory,False,False,True,,Support general,0.2764697307660354,113,Support general,0.2764697307660354,IT Service Desk,,,needs_review,below_threshold
+6681,Support general,False,False,True,,Support general,0.9421540849203873,810,Support general,0.9421540849203873,IT Service Desk,Support general,IT Service Desk,auto_routed,
+457,Support general,False,True,True,,Support general,0.3872690115234456,212,Support general,0.3872690115234456,IT Service Desk,,,needs_review,below_threshold
+353,Support general,False,False,True,,Support general,0.3723490014631448,209,Support general,0.3723490014631448,IT Service Desk,,,needs_review,below_threshold
+7428,Fileservice,False,False,True,,Fileservice,0.9623168747622407,516,Fileservice,0.9623168747622407,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+1243,Support general,False,False,True,,Support general,0.44443817937490354,122,Support general,0.44443817937490354,IT Service Desk,,,needs_review,below_threshold
+982,Software,False,False,True,,Software,0.5384426318414182,122,Software,0.5384426318414182,Application Support,Software,Application Support,auto_routed,
+1336,O365,False,False,True,,O365,0.5721189520934022,117,O365,0.5721189520934022,Collaboration Support,O365,Collaboration Support,auto_routed,
+13999,Fileservice,False,False,True,,Fileservice,0.9608950318579972,403,Fileservice,0.9608950318579972,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+975,Computer-Services,False,False,True,,Support general,0.2654899203131266,106,Support general,0.2654899203131266,IT Service Desk,,,needs_review,below_threshold
+712,Support general,False,True,True,,Support general,0.7554570739662496,118,Support general,0.7554570739662496,IT Service Desk,Support general,IT Service Desk,auto_routed,
+754,Support general,False,False,True,,Support general,0.7446482826003831,148,Support general,0.7446482826003831,IT Service Desk,Support general,IT Service Desk,auto_routed,
+647,O365,False,False,True,,O365,0.667175713311442,155,O365,0.667175713311442,Collaboration Support,O365,Collaboration Support,auto_routed,
+765,Support general,False,True,True,,Support general,0.7654411878821201,184,Support general,0.7654411878821201,IT Service Desk,Support general,IT Service Desk,auto_routed,
+348,O365,False,False,True,,Computer-Services,0.3268469419097,368,Computer-Services,0.3268469419097,Endpoint Support,,,needs_review,below_threshold
+710,Software,False,False,True,,Support general,0.42280876323048566,161,Support general,0.42280876323048566,IT Service Desk,,,needs_review,below_threshold
+802,Support general,False,False,True,,Support general,0.766549067820586,251,Support general,0.766549067820586,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1412,Active Directory,False,False,True,,Software,0.3144286435202792,36,Software,0.3144286435202792,Application Support,,,needs_review,below_threshold
+8599,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+1073,Software,False,False,True,,Software,0.39440532775250087,118,Software,0.39440532775250087,Application Support,,,needs_review,below_threshold
+790,Support general,False,False,True,,Support general,0.6281119265145778,220,Support general,0.6281119265145778,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1124,Fileservice,False,True,True,,Fileservice,0.7591455625009588,197,Fileservice,0.7591455625009588,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+1291,Support general,False,False,True,,Support general,0.6038697310638814,178,Support general,0.6038697310638814,IT Service Desk,Support general,IT Service Desk,auto_routed,
+5079,Support general,False,False,True,,Support general,0.8652031699640191,1179,Support general,0.8652031699640191,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1432,Active Directory,False,False,True,,Support general,0.3765102487295818,36,Support general,0.3765102487295818,IT Service Desk,,,needs_review,below_threshold
+10282,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+1356,O365,False,False,True,,O365,0.6257763882034378,106,O365,0.6257763882034378,Collaboration Support,O365,Collaboration Support,auto_routed,
+3769,Support general,False,False,True,,Support general,0.9400945165992819,801,Support general,0.9400945165992819,IT Service Desk,Support general,IT Service Desk,auto_routed,
+6486,Fileservice,False,False,True,,Fileservice,0.9522093041650311,390,Fileservice,0.9522093041650311,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+1025,Active Directory,False,False,True,,Support general,0.7046010928960023,145,Support general,0.7046010928960023,IT Service Desk,Support general,IT Service Desk,auto_routed,
+11453,Fileservice,False,False,True,,Fileservice,0.9558446811734389,375,Fileservice,0.9558446811734389,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+2618,Active Directory,False,False,True,,Support general,0.8092522234843511,1058,Support general,0.8092522234843511,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1442,Active Directory,False,False,True,,Support general,0.5857443455209886,27,Support general,0.5857443455209886,IT Service Desk,Support general,IT Service Desk,auto_routed,
+697,Support general,False,True,True,,Support general,0.7035178131315487,248,Support general,0.7035178131315487,IT Service Desk,Support general,IT Service Desk,auto_routed,
+9767,Active Directory,False,False,True,,Active Directory,0.3599522692989347,239,Active Directory,0.3599522692989347,Identity and Access,,,needs_review,below_threshold
+4029,Support general,False,False,True,,Support general,0.9353318896824349,820,Support general,0.9353318896824349,IT Service Desk,Support general,IT Service Desk,auto_routed,
+839,Software,False,False,True,,Software,0.35458207589079327,151,Software,0.35458207589079327,Application Support,,,needs_review,below_threshold
+8474,Support general,False,False,True,,Support general,0.40150191857538164,554,Support general,0.40150191857538164,IT Service Desk,,,needs_review,below_threshold
+3500,Fileservice,False,False,True,,Fileservice,0.9745257975029449,393,Fileservice,0.9745257975029449,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+745,Support general,False,False,True,,Support general,0.7624395683619772,189,Support general,0.7624395683619772,IT Service Desk,Support general,IT Service Desk,auto_routed,
+3688,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+805,Computer-Services,False,False,True,,Computer-Services,0.5855913639452971,131,Computer-Services,0.5855913639452971,Endpoint Support,Computer-Services,Endpoint Support,auto_routed,
+4124,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+1138,Support general,False,False,True,,Support general,0.4831873712003901,133,Support general,0.4831873712003901,IT Service Desk,,,needs_review,below_threshold
+2868,Fileservice,False,False,True,,Fileservice,0.9676127622783252,398,Fileservice,0.9676127622783252,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+1020,Support general,False,False,True,,Support general,0.8376597551419538,247,Support general,0.8376597551419538,IT Service Desk,Support general,IT Service Desk,auto_routed,
+573,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+630,Support general,False,False,True,,Support general,0.7495928389887396,242,Support general,0.7495928389887396,IT Service Desk,Support general,IT Service Desk,auto_routed,
+929,Software,False,False,True,,Software,0.48820202578084976,151,Software,0.48820202578084976,Application Support,,,needs_review,below_threshold
+628,O365,False,False,True,,Support general,0.4239689480465295,188,Support general,0.4239689480465295,IT Service Desk,,,needs_review,below_threshold
+980,Software,False,False,True,,Software,0.4025859115775089,103,Software,0.4025859115775089,Application Support,,,needs_review,below_threshold
+722,O365,False,False,True,,Support general,0.45612484537385406,195,Support general,0.45612484537385406,IT Service Desk,,,needs_review,below_threshold
+859,Computer-Services,False,False,True,,Support general,0.43835839963172557,212,Support general,0.43835839963172557,IT Service Desk,,,needs_review,below_threshold
+1309,Fileservice,False,False,True,,Support general,0.6982754535878243,124,Support general,0.6982754535878243,IT Service Desk,Support general,IT Service Desk,auto_routed,
+8456,Support general,False,False,True,,Support general,0.8329420709694474,873,Support general,0.8329420709694474,IT Service Desk,Support general,IT Service Desk,auto_routed,
+652,O365,False,False,True,,Support general,0.5690217389718335,200,Support general,0.5690217389718335,IT Service Desk,Support general,IT Service Desk,auto_routed,
+4448,Support general,False,False,True,,Support general,0.9138912740666482,906,Support general,0.9138912740666482,IT Service Desk,Support general,IT Service Desk,auto_routed,
+674,Fileservice,False,False,True,,Fileservice,0.8084724931498047,186,Fileservice,0.8084724931498047,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+4253,Fileservice,False,False,True,,Fileservice,0.964930950855292,389,Fileservice,0.964930950855292,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+11343,Support general,False,False,True,,Support general,0.8526979442683892,1060,Support general,0.8526979442683892,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1434,Active Directory,False,False,True,,Support general,0.3308274768802867,30,Support general,0.3308274768802867,IT Service Desk,,,needs_review,below_threshold
+1006,Support general,False,False,True,,Support general,0.559189344787438,127,Support general,0.559189344787438,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1317,Fileservice,False,False,True,,Fileservice,0.2902102871948448,134,Fileservice,0.2902102871948448,Infrastructure Support,,,needs_review,below_threshold
+742,Support general,False,False,True,,Support general,0.6433264348288396,143,Support general,0.6433264348288396,IT Service Desk,Support general,IT Service Desk,auto_routed,
+4468,Software,False,False,True,,Support general,0.5138835739507229,419,Support general,0.5138835739507229,IT Service Desk,Support general,IT Service Desk,auto_routed,
+6164,Fileservice,False,False,True,,Fileservice,0.9402264596180508,512,Fileservice,0.9402264596180508,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+4376,Support general,False,False,True,,Support general,0.778908523105586,1299,Support general,0.778908523105586,IT Service Desk,Support general,IT Service Desk,auto_routed,
+7332,Support general,False,False,True,,Support general,0.9321656730992229,742,Support general,0.9321656730992229,IT Service Desk,Support general,IT Service Desk,auto_routed,
+2968,O365,False,False,True,,O365,0.23955757391347304,371,O365,0.23955757391347304,Collaboration Support,,,needs_review,below_threshold
+10169,Support general,False,False,True,,Support general,0.7524760392614533,1260,Support general,0.7524760392614533,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1169,Support general,False,True,True,,Support general,0.4960653969750816,258,Support general,0.4960653969750816,IT Service Desk,,,needs_review,below_threshold
+10247,Fileservice,False,False,True,,Fileservice,0.9604380930005985,403,Fileservice,0.9604380930005985,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+743,Support general,False,True,True,,Support general,0.7554570739662496,118,Support general,0.7554570739662496,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1199,Active Directory,False,False,True,,Support general,0.34533698217315656,106,Support general,0.34533698217315656,IT Service Desk,,,needs_review,below_threshold
+1122,Support general,False,False,True,,Support general,0.7277215215494244,295,Support general,0.7277215215494244,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1269,Support general,False,False,True,,Support general,0.4335105729862978,182,Support general,0.4335105729862978,IT Service Desk,,,needs_review,below_threshold
+927,Computer-Services,False,False,True,,Support general,0.4537620495434498,115,Support general,0.4537620495434498,IT Service Desk,,,needs_review,below_threshold
+1318,Fileservice,False,False,True,,Support general,0.25767427814438465,204,Support general,0.25767427814438465,IT Service Desk,,,needs_review,below_threshold
+1211,Support general,False,False,True,,Support general,0.588434855090769,93,Support general,0.588434855090769,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1247,O365,False,False,True,,O365,0.6500247492455458,127,O365,0.6500247492455458,Collaboration Support,O365,Collaboration Support,auto_routed,
+1092,Support general,False,False,True,,O365,0.3192181689498984,105,O365,0.3192181689498984,Collaboration Support,,,needs_review,below_threshold
+7507,Fileservice,False,False,True,,Fileservice,0.9771499487699359,373,Fileservice,0.9771499487699359,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+806,Active Directory,False,False,True,,Support general,0.27514779737024375,137,Support general,0.27514779737024375,IT Service Desk,,,needs_review,below_threshold
+10119,Support general,False,False,True,,Support general,0.9274187257512743,811,Support general,0.9274187257512743,IT Service Desk,Support general,IT Service Desk,auto_routed,
+3868,Fileservice,False,False,True,,Fileservice,0.9690039275632021,401,Fileservice,0.9690039275632021,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+35,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+5854,Fileservice,False,False,True,,Fileservice,0.37866808849850775,278,Fileservice,0.37866808849850775,Infrastructure Support,,,needs_review,below_threshold
+4725,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+3180,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+3038,Support general,False,False,True,,Support general,0.8201024133635386,1123,Support general,0.8201024133635386,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1116,Support general,False,False,True,,Software,0.3365339163133609,147,Software,0.3365339163133609,Application Support,,,needs_review,below_threshold
+14108,Software,False,False,True,,Software,0.548920358877962,267,Software,0.548920358877962,Application Support,Software,Application Support,auto_routed,
+8170,Active Directory,False,False,True,,Active Directory,0.30180905791974066,678,Active Directory,0.30180905791974066,Identity and Access,,,needs_review,below_threshold
+898,Computer-Services,False,False,True,,Computer-Services,0.8104087152614395,130,Computer-Services,0.8104087152614395,Endpoint Support,Computer-Services,Endpoint Support,auto_routed,
+9275,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+9508,O365,False,False,True,,O365,0.30129499982992086,177,O365,0.30129499982992086,Collaboration Support,,,needs_review,below_threshold
+1053,Computer-Services,False,False,True,,Computer-Services,0.4537153720202134,109,Computer-Services,0.4537153720202134,Endpoint Support,,,needs_review,below_threshold
+10905,Software,False,False,True,,Software,0.6402755027271254,93,Software,0.6402755027271254,Application Support,Software,Application Support,auto_routed,
+8676,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+4482,O365,False,False,True,,Support general,0.402416287073874,577,Support general,0.402416287073874,IT Service Desk,,,needs_review,below_threshold
+2817,O365,False,False,True,,Software,0.22930479109991175,38,Software,0.22930479109991175,Application Support,,,needs_review,below_threshold
+7519,Fileservice,False,False,True,,Fileservice,0.9758157021211386,374,Fileservice,0.9758157021211386,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+735,Support general,False,False,True,,Support general,0.6342211213130856,158,Support general,0.6342211213130856,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1270,Support general,False,False,True,,Support general,0.5081013162894442,163,Support general,0.5081013162894442,IT Service Desk,Support general,IT Service Desk,auto_routed,
+14140,Support general,False,False,True,,Support general,0.8394427414374969,1017,Support general,0.8394427414374969,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1251,Support general,False,True,True,,Support general,0.8118375824952095,272,Support general,0.8118375824952095,IT Service Desk,Support general,IT Service Desk,auto_routed,
+9996,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+848,Support general,False,False,True,,Support general,0.76579098659949,257,Support general,0.76579098659949,IT Service Desk,Support general,IT Service Desk,auto_routed,
+917,Computer-Services,False,False,True,,Computer-Services,0.399662710150833,169,Computer-Services,0.399662710150833,Endpoint Support,,,needs_review,below_threshold
+985,Software,False,False,True,,Software,0.4563508487240049,146,Software,0.4563508487240049,Application Support,,,needs_review,below_threshold
+9724,Fileservice,False,False,True,,Fileservice,0.9457885868933722,446,Fileservice,0.9457885868933722,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+6285,O365,False,False,True,,O365,0.49459154789178744,537,O365,0.49459154789178744,Collaboration Support,,,needs_review,below_threshold
+835,Support general,False,False,True,,Support general,0.5195983676315198,155,Support general,0.5195983676315198,IT Service Desk,Support general,IT Service Desk,auto_routed,
+9020,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+1183,Support general,False,False,True,,Support general,0.4118261674050562,88,Support general,0.4118261674050562,IT Service Desk,,,needs_review,below_threshold
+1113,Support general,False,False,True,,Support general,0.6069626034301895,243,Support general,0.6069626034301895,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1217,O365,False,False,True,,Support general,0.39365351699899365,204,Support general,0.39365351699899365,IT Service Desk,,,needs_review,below_threshold
+1144,Support general,False,False,True,,Support general,0.4987808064943227,124,Support general,0.4987808064943227,IT Service Desk,,,needs_review,below_threshold
+385,Fileservice,False,False,True,,Fileservice,0.9815152767209137,373,Fileservice,0.9815152767209137,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+7620,Fileservice,False,False,True,,Fileservice,0.9642003308555412,394,Fileservice,0.9642003308555412,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+6016,Support general,False,False,True,,Support general,0.9363602443386354,793,Support general,0.9363602443386354,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1059,Computer-Services,False,False,True,,Computer-Services,0.34680007188224343,112,Computer-Services,0.34680007188224343,Endpoint Support,,,needs_review,below_threshold
+872,O365,False,False,True,,O365,0.5507012032781916,126,O365,0.5507012032781916,Collaboration Support,O365,Collaboration Support,auto_routed,
+1384,O365,False,False,True,,Support general,0.3601062459380452,130,Support general,0.3601062459380452,IT Service Desk,,,needs_review,below_threshold
+4059,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+1166,Support general,False,False,True,,Support general,0.5889009042237592,122,Support general,0.5889009042237592,IT Service Desk,Support general,IT Service Desk,auto_routed,
+11547,Fileservice,False,True,True,,Fileservice,0.9703260231762058,511,Fileservice,0.9703260231762058,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+9800,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+977,Support general,False,False,True,,Support general,0.4614556853710139,88,Support general,0.4614556853710139,IT Service Desk,,,needs_review,below_threshold
+679,Support general,False,True,True,,Support general,0.6707366516158373,170,Support general,0.6707366516158373,IT Service Desk,Support general,IT Service Desk,auto_routed,
+808,Computer-Services,False,False,True,,Computer-Services,0.3372473143122534,131,Computer-Services,0.3372473143122534,Endpoint Support,,,needs_review,below_threshold
+8825,O365,False,False,True,,Support general,0.2931014576295415,201,Support general,0.2931014576295415,IT Service Desk,,,needs_review,below_threshold
+1256,Support general,False,False,True,,Support general,0.35284476111714735,163,Support general,0.35284476111714735,IT Service Desk,,,needs_review,below_threshold
+3243,Fileservice,False,False,True,,Fileservice,0.9515555943868065,423,Fileservice,0.9515555943868065,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+960,Computer-Services,False,False,True,,Computer-Services,0.4097544112047644,153,Computer-Services,0.4097544112047644,Endpoint Support,,,needs_review,below_threshold
+1167,Support general,False,False,True,,Support general,0.46357468681821123,102,Support general,0.46357468681821123,IT Service Desk,,,needs_review,below_threshold
+539,O365,False,False,True,,O365,0.3984884517193868,181,O365,0.3984884517193868,Collaboration Support,,,needs_review,below_threshold
+1423,Active Directory,False,False,True,,Active Directory,0.32403569099951385,126,Active Directory,0.32403569099951385,Identity and Access,,,needs_review,below_threshold
+5242,Fileservice,False,False,True,,Fileservice,0.9802674762918608,359,Fileservice,0.9802674762918608,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+10439,Support general,False,False,True,,Support general,0.925369886355367,873,Support general,0.925369886355367,IT Service Desk,Support general,IT Service Desk,auto_routed,
+4140,Active Directory,False,True,True,,Active Directory,0.4879780499290073,171,Active Directory,0.4879780499290073,Identity and Access,,,needs_review,below_threshold
+5603,Fileservice,False,False,True,,Fileservice,0.9377079211332827,397,Fileservice,0.9377079211332827,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+11019,Computer-Services,False,False,True,,Computer-Services,0.8537526300722119,277,Computer-Services,0.8537526300722119,Endpoint Support,Computer-Services,Endpoint Support,auto_routed,
+11224,Support general,False,False,True,,Support general,0.9251947434126501,762,Support general,0.9251947434126501,IT Service Desk,Support general,IT Service Desk,auto_routed,
+11527,Support general,False,False,True,,Support general,0.8413080929359115,1022,Support general,0.8413080929359115,IT Service Desk,Support general,IT Service Desk,auto_routed,
+672,O365,False,False,True,,Support general,0.5421589092927429,179,Support general,0.5421589092927429,IT Service Desk,Support general,IT Service Desk,auto_routed,
+6336,Active Directory,False,False,True,,Support general,0.8692551835057757,913,Support general,0.8692551835057757,IT Service Desk,Support general,IT Service Desk,auto_routed,
+6957,Fileservice,False,False,True,,Fileservice,0.9807135315779026,353,Fileservice,0.9807135315779026,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+456,O365,False,False,True,,Support general,0.521181229775155,248,Support general,0.521181229775155,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1212,O365,False,False,True,,Support general,0.5101780936500419,137,Support general,0.5101780936500419,IT Service Desk,Support general,IT Service Desk,auto_routed,
+105,Support general,False,False,True,,Support general,0.7498270111132304,1482,Support general,0.7498270111132304,IT Service Desk,Support general,IT Service Desk,auto_routed,
+2693,Support general,False,False,True,,Support general,0.9424751928174786,821,Support general,0.9424751928174786,IT Service Desk,Support general,IT Service Desk,auto_routed,
+4239,O365,False,False,True,,Support general,0.28485429800115053,301,Support general,0.28485429800115053,IT Service Desk,,,needs_review,below_threshold
+950,Software,False,False,True,,Support general,0.31840134850532165,101,Support general,0.31840134850532165,IT Service Desk,,,needs_review,below_threshold
+13923,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+1012,Support general,False,False,True,,Support general,0.6174302372657042,109,Support general,0.6174302372657042,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1373,Support general,False,False,True,,Support general,0.6586321497921532,161,Support general,0.6586321497921532,IT Service Desk,Support general,IT Service Desk,auto_routed,
+9735,Fileservice,False,False,True,,Fileservice,0.962316231033004,464,Fileservice,0.962316231033004,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+748,Support general,False,True,True,,Support general,0.7654411878821201,184,Support general,0.7654411878821201,IT Service Desk,Support general,IT Service Desk,auto_routed,
+10069,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+1192,Software,False,False,True,,Software,0.4580652998787716,129,Software,0.4580652998787716,Application Support,,,needs_review,below_threshold
+12286,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+622,Support general,False,True,True,,Support general,0.7654411878821201,184,Support general,0.7654411878821201,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1195,Software,False,False,True,,Software,0.44495514732707636,153,Software,0.44495514732707636,Application Support,,,needs_review,below_threshold
+11240,Support general,False,False,True,,Support general,0.8211477100569384,862,Support general,0.8211477100569384,IT Service Desk,Support general,IT Service Desk,auto_routed,
+8348,Fileservice,False,False,True,,Fileservice,0.9587867158064511,475,Fileservice,0.9587867158064511,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+3683,Fileservice,False,True,True,,Fileservice,0.9727750845050693,380,Fileservice,0.9727750845050693,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+1380,O365,False,False,True,,O365,0.5553588178162001,119,O365,0.5553588178162001,Collaboration Support,O365,Collaboration Support,auto_routed,
+9955,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+1101,Software,False,False,True,,Software,0.48017246142049763,165,Software,0.48017246142049763,Application Support,,,needs_review,below_threshold
+1344,O365,False,True,True,,O365,0.7858159897426642,85,O365,0.7858159897426642,Collaboration Support,O365,Collaboration Support,auto_routed,
+3772,Software,False,False,True,,Support general,0.31606145590451085,241,Support general,0.31606145590451085,IT Service Desk,,,needs_review,below_threshold
+764,Fileservice,False,True,True,,Fileservice,0.7771234286631383,198,Fileservice,0.7771234286631383,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+1385,O365,False,False,True,,Support general,0.38354897070166216,151,Support general,0.38354897070166216,IT Service Desk,,,needs_review,below_threshold
+8278,O365,False,False,True,,Active Directory,0.48880484561228765,130,Active Directory,0.48880484561228765,Identity and Access,,,needs_review,below_threshold
+11321,Support general,False,False,True,,Support general,0.9362655934332492,817,Support general,0.9362655934332492,IT Service Desk,Support general,IT Service Desk,auto_routed,
+769,Support general,False,False,True,,Support general,0.6945026789247486,184,Support general,0.6945026789247486,IT Service Desk,Support general,IT Service Desk,auto_routed,
+9400,Fileservice,False,False,True,,Fileservice,0.9707030241072095,472,Fileservice,0.9707030241072095,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+705,Software,False,False,True,,Support general,0.5621635654041129,186,Support general,0.5621635654041129,IT Service Desk,Support general,IT Service Desk,auto_routed,
+11518,Computer-Services,False,False,True,,Computer-Services,0.7776914040459002,143,Computer-Services,0.7776914040459002,Endpoint Support,Computer-Services,Endpoint Support,auto_routed,
+6128,Fileservice,False,True,True,,Fileservice,0.9703260231762058,511,Fileservice,0.9703260231762058,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+1147,Support general,False,False,True,,Support general,0.48508272872520836,158,Support general,0.48508272872520836,IT Service Desk,,,needs_review,below_threshold
+468,O365,False,False,True,,Support general,0.5511273949102684,164,Support general,0.5511273949102684,IT Service Desk,Support general,IT Service Desk,auto_routed,
+673,Fileservice,False,True,True,,Fileservice,0.7028617148111069,208,Fileservice,0.7028617148111069,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+8722,Fileservice,False,False,True,,Fileservice,0.954104496459186,428,Fileservice,0.954104496459186,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+6851,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+5828,O365,False,False,True,,O365,0.3626568414665095,411,O365,0.3626568414665095,Collaboration Support,,,needs_review,below_threshold
+7032,Fileservice,False,False,True,,Fileservice,0.9764745522976802,373,Fileservice,0.9764745522976802,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+906,Software,False,False,True,,Support general,0.39641581026490325,119,Support general,0.39641581026490325,IT Service Desk,,,needs_review,below_threshold
+1111,Support general,False,False,True,,Support general,0.5187251593310765,231,Support general,0.5187251593310765,IT Service Desk,Support general,IT Service Desk,auto_routed,
+851,Support general,False,True,True,,Support general,0.6031462087549555,97,Support general,0.6031462087549555,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1084,Support general,False,False,True,,Support general,0.5541385017936133,116,Support general,0.5541385017936133,IT Service Desk,Support general,IT Service Desk,auto_routed,
+8978,O365,False,False,True,,Fileservice,0.3091290855227211,175,Fileservice,0.3091290855227211,Infrastructure Support,,,needs_review,below_threshold
+922,Support general,False,False,True,,Fileservice,0.2723678596524071,232,Fileservice,0.2723678596524071,Infrastructure Support,,,needs_review,below_threshold
+995,Computer-Services,False,False,True,,Computer-Services,0.7837680519073166,121,Computer-Services,0.7837680519073166,Endpoint Support,Computer-Services,Endpoint Support,auto_routed,
+1354,O365,False,False,True,,O365,0.2962924103962622,121,O365,0.2962924103962622,Collaboration Support,,,needs_review,below_threshold
+36,O365,False,False,True,,O365,0.40971507110790817,63,O365,0.40971507110790817,Collaboration Support,,,needs_review,below_threshold
+8045,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+289,Support general,False,True,True,,Support general,0.7554570739662496,118,Support general,0.7554570739662496,IT Service Desk,Support general,IT Service Desk,auto_routed,
+60,Support general,False,False,True,,Support general,0.5731896982007604,121,Support general,0.5731896982007604,IT Service Desk,Support general,IT Service Desk,auto_routed,
+758,Support general,False,True,True,,Support general,0.7695798389282149,212,Support general,0.7695798389282149,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1341,O365,False,True,True,,O365,0.7858159897426642,85,O365,0.7858159897426642,Collaboration Support,O365,Collaboration Support,auto_routed,
+1280,Computer-Services,False,False,True,,Support general,0.27942067497073925,115,Support general,0.27942067497073925,IT Service Desk,,,needs_review,below_threshold
+6429,Support general,False,False,True,,Support general,0.8310837793280511,894,Support general,0.8310837793280511,IT Service Desk,Support general,IT Service Desk,auto_routed,
+592,Fileservice,False,False,True,,Fileservice,0.6274954293339557,216,Fileservice,0.6274954293339557,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+1023,Active Directory,False,False,True,,Support general,0.6351554268540577,103,Support general,0.6351554268540577,IT Service Desk,Support general,IT Service Desk,auto_routed,
+904,Fileservice,False,False,True,,Fileservice,0.34111030494386235,124,Fileservice,0.34111030494386235,Infrastructure Support,,,needs_review,below_threshold
+1259,Support general,False,False,True,,Support general,0.6049428937895096,156,Support general,0.6049428937895096,IT Service Desk,Support general,IT Service Desk,auto_routed,
+5224,Fileservice,False,False,True,,Support general,0.30058334129553765,450,Support general,0.30058334129553765,IT Service Desk,,,needs_review,below_threshold
+1245,Fileservice,False,False,True,,Support general,0.41291245226890305,159,Support general,0.41291245226890305,IT Service Desk,,,needs_review,below_threshold
+1007,Software,False,False,True,,Support general,0.3054961495580067,139,Support general,0.3054961495580067,IT Service Desk,,,needs_review,below_threshold
+1320,Support general,False,False,True,,Support general,0.7261866564664585,307,Support general,0.7261866564664585,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1275,Computer-Services,False,False,True,,Computer-Services,0.3267854462833388,169,Computer-Services,0.3267854462833388,Endpoint Support,,,needs_review,below_threshold
+719,Fileservice,False,True,True,,Fileservice,0.8220976375448974,184,Fileservice,0.8220976375448974,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+14221,Support general,False,False,True,,Support general,0.817972482168745,1009,Support general,0.817972482168745,IT Service Desk,Support general,IT Service Desk,auto_routed,
+951,Software,False,False,True,,Support general,0.5457091374207391,130,Support general,0.5457091374207391,IT Service Desk,Support general,IT Service Desk,auto_routed,
+6087,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+6196,Support general,False,False,True,,Support general,0.3969204807153682,544,Support general,0.3969204807153682,IT Service Desk,,,needs_review,below_threshold
+834,Software,False,False,True,,Support general,0.4307350503540832,155,Support general,0.4307350503540832,IT Service Desk,,,needs_review,below_threshold
+6861,Support general,False,False,True,,Support general,0.8891975274658216,778,Support general,0.8891975274658216,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1128,Fileservice,False,False,True,,Software,0.35688012262137875,195,Software,0.35688012262137875,Application Support,,,needs_review,below_threshold
+814,Support general,False,False,True,,Support general,0.6129498205974075,111,Support general,0.6129498205974075,IT Service Desk,Support general,IT Service Desk,auto_routed,
+13784,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+1321,O365,False,False,True,,O365,0.4935741086353041,143,O365,0.4935741086353041,Collaboration Support,,,needs_review,below_threshold
+933,Software,False,False,True,,Support general,0.38102462712226626,186,Support general,0.38102462712226626,IT Service Desk,,,needs_review,below_threshold
+829,Active Directory,False,False,True,,Active Directory,0.3820689314360665,104,Active Directory,0.3820689314360665,Identity and Access,,,needs_review,below_threshold
+614,Support general,False,False,True,,Support general,0.5019235867139639,181,Support general,0.5019235867139639,IT Service Desk,Support general,IT Service Desk,auto_routed,
+8933,Fileservice,False,False,True,,Fileservice,0.9770585917789237,352,Fileservice,0.9770585917789237,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+190,Support general,False,False,True,,Support general,0.641920549961733,167,Support general,0.641920549961733,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1232,Computer-Services,False,False,True,,Computer-Services,0.5288451122671087,138,Computer-Services,0.5288451122671087,Endpoint Support,Computer-Services,Endpoint Support,auto_routed,
+747,Support general,False,True,True,,Support general,0.7654411878821201,184,Support general,0.7654411878821201,IT Service Desk,Support general,IT Service Desk,auto_routed,
+8990,Fileservice,False,False,True,,Fileservice,0.9108072912832282,577,Fileservice,0.9108072912832282,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+4563,Fileservice,False,False,True,,Fileservice,0.9738065565482088,355,Fileservice,0.9738065565482088,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+2665,Fileservice,False,False,True,,Fileservice,0.2946943502947784,508,Fileservice,0.2946943502947784,Infrastructure Support,,,needs_review,below_threshold
+912,Fileservice,False,False,True,,Fileservice,0.9787445827150744,364,Fileservice,0.9787445827150744,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+6528,Fileservice,False,True,True,,Fileservice,0.9703260231762058,511,Fileservice,0.9703260231762058,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+823,Computer-Services,False,False,True,,Support general,0.2948953267007992,109,Support general,0.2948953267007992,IT Service Desk,,,needs_review,below_threshold
+11262,Support general,False,False,True,,Support general,0.8314578090765192,876,Support general,0.8314578090765192,IT Service Desk,Support general,IT Service Desk,auto_routed,
+9921,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+965,Computer-Services,False,False,True,,Computer-Services,0.5163723757410426,151,Computer-Services,0.5163723757410426,Endpoint Support,Computer-Services,Endpoint Support,auto_routed,
+8960,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+9819,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+1331,O365,False,True,True,,O365,0.7858159897426642,85,O365,0.7858159897426642,Collaboration Support,O365,Collaboration Support,auto_routed,
+14092,Fileservice,False,False,True,,Fileservice,0.9728690359545746,398,Fileservice,0.9728690359545746,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+1386,O365,False,False,True,,O365,0.5277561158205115,106,O365,0.5277561158205115,Collaboration Support,O365,Collaboration Support,auto_routed,
+7551,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+1378,Fileservice,False,False,True,,Fileservice,0.4041110657793229,115,Fileservice,0.4041110657793229,Infrastructure Support,,,needs_review,below_threshold
+9066,Support general,False,False,True,,Support general,0.9359961813989162,797,Support general,0.9359961813989162,IT Service Desk,Support general,IT Service Desk,auto_routed,
+3964,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+875,O365,False,False,True,,O365,0.3975077994074134,118,O365,0.3975077994074134,Collaboration Support,,,needs_review,below_threshold
+700,O365,False,False,True,,Support general,0.5216642177094928,187,Support general,0.5216642177094928,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1125,Software,False,False,True,,Software,0.3568549676728308,103,Software,0.3568549676728308,Application Support,,,needs_review,below_threshold
+1209,Computer-Services,False,False,True,,Computer-Services,0.5433108857040465,164,Computer-Services,0.5433108857040465,Endpoint Support,Computer-Services,Endpoint Support,auto_routed,
+10315,Software,False,False,True,,Software,0.2843909691274694,124,Software,0.2843909691274694,Application Support,,,needs_review,below_threshold
+619,Support general,False,True,True,,Support general,0.7654411878821201,184,Support general,0.7654411878821201,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1105,Support general,False,False,True,,Support general,0.6053771692915516,232,Support general,0.6053771692915516,IT Service Desk,Support general,IT Service Desk,auto_routed,
+5287,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+4561,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+1359,O365,False,False,True,,O365,0.5886984375831142,109,O365,0.5886984375831142,Collaboration Support,O365,Collaboration Support,auto_routed,
+595,Support general,False,False,True,,Support general,0.5726678281025496,221,Support general,0.5726678281025496,IT Service Desk,Support general,IT Service Desk,auto_routed,
+694,Support general,False,True,True,,Support general,0.7554570739662496,118,Support general,0.7554570739662496,IT Service Desk,Support general,IT Service Desk,auto_routed,
+3503,O365,False,False,True,,Support general,0.2954644132688594,229,Support general,0.2954644132688594,IT Service Desk,,,needs_review,below_threshold
+9531,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+1121,Support general,False,False,True,,Support general,0.2920118614751324,116,Support general,0.2920118614751324,IT Service Desk,,,needs_review,below_threshold
+993,Computer-Services,False,False,True,,Computer-Services,0.468464927555221,149,Computer-Services,0.468464927555221,Endpoint Support,,,needs_review,below_threshold
+1115,Support general,False,False,True,,Support general,0.524440151842236,242,Support general,0.524440151842236,IT Service Desk,Support general,IT Service Desk,auto_routed,
+8604,Fileservice,False,False,True,,Fileservice,0.909360879602301,562,Fileservice,0.909360879602301,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+10620,Support general,False,False,True,,Support general,0.843598795533961,885,Support general,0.843598795533961,IT Service Desk,Support general,IT Service Desk,auto_routed,
+2480,O365,False,False,True,,O365,0.2649257831278147,322,O365,0.2649257831278147,Collaboration Support,,,needs_review,below_threshold
+1443,Fileservice,False,False,True,,Fileservice,0.29691786219798133,45,Fileservice,0.29691786219798133,Infrastructure Support,,,needs_review,below_threshold
+954,Fileservice,False,False,True,,Fileservice,0.36162917710331743,245,Fileservice,0.36162917710331743,Infrastructure Support,,,needs_review,below_threshold
+1083,Software,False,False,True,,Support general,0.2988934784124161,126,Support general,0.2988934784124161,IT Service Desk,,,needs_review,below_threshold
+853,Support general,False,False,True,,Support general,0.5860522783932578,82,Support general,0.5860522783932578,IT Service Desk,Support general,IT Service Desk,auto_routed,
+626,Fileservice,False,True,True,,Fileservice,0.8220976375448974,184,Fileservice,0.8220976375448974,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+4035,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+876,Computer-Services,False,False,True,,Support general,0.6392546256327355,109,Support general,0.6392546256327355,IT Service Desk,Support general,IT Service Desk,auto_routed,
+472,Fileservice,False,False,True,,Fileservice,0.9676127622783252,398,Fileservice,0.9676127622783252,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+10426,Support general,False,False,True,,Support general,0.8363759491406181,937,Support general,0.8363759491406181,IT Service Desk,Support general,IT Service Desk,auto_routed,
+8977,Fileservice,False,False,True,,Fileservice,0.9551118268745254,485,Fileservice,0.9551118268745254,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+6901,Fileservice,False,False,True,,Fileservice,0.9566122518614072,403,Fileservice,0.9566122518614072,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+10678,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+1193,Support general,False,False,True,,Support general,0.5690107133874216,178,Support general,0.5690107133874216,IT Service Desk,Support general,IT Service Desk,auto_routed,
+5653,Fileservice,False,False,True,,Fileservice,0.9729780387100663,370,Fileservice,0.9729780387100663,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+807,Support general,False,False,True,,Support general,0.4124039253368936,318,Support general,0.4124039253368936,IT Service Desk,,,needs_review,below_threshold
+600,Support general,False,False,True,,Support general,0.8109476517110553,178,Support general,0.8109476517110553,IT Service Desk,Support general,IT Service Desk,auto_routed,
+11239,Fileservice,False,False,True,,Fileservice,0.980193197307542,352,Fileservice,0.980193197307542,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+1258,Support general,False,False,True,,Support general,0.5375786988205339,168,Support general,0.5375786988205339,IT Service Desk,Support general,IT Service Desk,auto_routed,
+10488,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+10194,Fileservice,False,False,True,,Fileservice,0.34214994505699187,488,Fileservice,0.34214994505699187,Infrastructure Support,,,needs_review,below_threshold
+1391,Support general,False,False,True,,Support general,0.5599680715644911,127,Support general,0.5599680715644911,IT Service Desk,Support general,IT Service Desk,auto_routed,
+7617,Fileservice,False,False,True,,Fileservice,0.9747005136471314,373,Fileservice,0.9747005136471314,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+1433,Active Directory,False,False,True,,Support general,0.5744998571270286,48,Support general,0.5744998571270286,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1295,Computer-Services,False,False,True,,Computer-Services,0.34012858619694586,150,Computer-Services,0.34012858619694586,Endpoint Support,,,needs_review,below_threshold
+1307,Software,False,False,True,,Software,0.2961963387972011,110,Software,0.2961963387972011,Application Support,,,needs_review,below_threshold
+746,Software,False,False,True,,Software,0.29145565953670904,173,Software,0.29145565953670904,Application Support,,,needs_review,below_threshold
+4885,Software,False,False,True,,Software,0.2547776429377418,127,Software,0.2547776429377418,Application Support,,,needs_review,below_threshold
+6952,Fileservice,False,False,True,,Fileservice,0.9325583205404044,400,Fileservice,0.9325583205404044,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+2786,Fileservice,False,False,True,,Fileservice,0.6874628716277362,131,Fileservice,0.6874628716277362,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+10699,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+11177,Support general,False,False,True,,Support general,0.6382329990995772,425,Support general,0.6382329990995772,IT Service Desk,Support general,IT Service Desk,auto_routed,
+751,O365,False,False,True,,Support general,0.5276882987701685,184,Support general,0.5276882987701685,IT Service Desk,Support general,IT Service Desk,auto_routed,
+867,Computer-Services,False,False,True,,Computer-Services,0.6193513853556093,118,Computer-Services,0.6193513853556093,Endpoint Support,Computer-Services,Endpoint Support,auto_routed,
+1441,Active Directory,False,False,True,,Support general,0.6003737613890673,67,Support general,0.6003737613890673,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1353,Support general,False,False,True,,Support general,0.4713760117051245,178,Support general,0.4713760117051245,IT Service Desk,,,needs_review,below_threshold
+738,Support general,False,False,True,,Support general,0.7446482826003831,148,Support general,0.7446482826003831,IT Service Desk,Support general,IT Service Desk,auto_routed,
+864,Support general,False,False,True,,Support general,0.4924643208155067,170,Support general,0.4924643208155067,IT Service Desk,,,needs_review,below_threshold
+1118,Support general,False,False,True,,Support general,0.529318481615984,121,Support general,0.529318481615984,IT Service Desk,Support general,IT Service Desk,auto_routed,
+690,Fileservice,False,True,True,,Fileservice,0.8220976375448974,184,Fileservice,0.8220976375448974,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+850,Software,False,False,True,,Software,0.5789120969935786,112,Software,0.5789120969935786,Application Support,Software,Application Support,auto_routed,
+14088,O365,False,False,True,,Support general,0.7142330335105256,103,Support general,0.7142330335105256,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1288,Computer-Services,False,False,True,,Computer-Services,0.5483227068906038,162,Computer-Services,0.5483227068906038,Endpoint Support,Computer-Services,Endpoint Support,auto_routed,
+7847,Support general,False,False,True,,Support general,0.8331462267801804,1283,Support general,0.8331462267801804,IT Service Desk,Support general,IT Service Desk,auto_routed,
+637,O365,False,False,True,,O365,0.2645865898713805,208,O365,0.2645865898713805,Collaboration Support,,,needs_review,below_threshold
+811,Software,False,False,True,,Support general,0.6020907382964563,89,Support general,0.6020907382964563,IT Service Desk,Support general,IT Service Desk,auto_routed,
+13804,Support general,False,False,True,,Support general,0.9282607408978907,783,Support general,0.9282607408978907,IT Service Desk,Support general,IT Service Desk,auto_routed,
+774,Support general,False,False,True,,Support general,0.5666233206621125,248,Support general,0.5666233206621125,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1028,Support general,False,False,True,,Software,0.46075428183677214,260,Software,0.46075428183677214,Application Support,,,needs_review,below_threshold
+633,Software,False,False,True,,Support general,0.29000325873933847,146,Support general,0.29000325873933847,IT Service Desk,,,needs_review,below_threshold
+7531,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+603,Support general,False,False,True,,Support general,0.5726678281025496,221,Support general,0.5726678281025496,IT Service Desk,Support general,IT Service Desk,auto_routed,
+877,O365,False,False,True,,O365,0.27562865367202777,103,O365,0.27562865367202777,Collaboration Support,,,needs_review,below_threshold
+793,Active Directory,False,True,True,,Support general,0.6670923090660401,197,Support general,0.6670923090660401,IT Service Desk,Support general,IT Service Desk,auto_routed,
+653,O365,False,False,True,,Support general,0.616403205383454,154,Support general,0.616403205383454,IT Service Desk,Support general,IT Service Desk,auto_routed,
+1173,Support general,False,False,True,,Support general,0.4451324216036867,116,Support general,0.4451324216036867,IT Service Desk,,,needs_review,below_threshold
+4280,EOL,False,True,True,,Software,0.3002367804664777,203,Software,0.3002367804664777,Application Support,,,needs_review,below_threshold
+3893,Fileservice,False,False,True,,Fileservice,0.9678730159112061,365,Fileservice,0.9678730159112061,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+1013,Software,False,False,True,,O365,0.27924128308618357,150,O365,0.27924128308618357,Collaboration Support,,,needs_review,below_threshold
+662,Fileservice,False,False,True,,Fileservice,0.6042025739947112,221,Fileservice,0.6042025739947112,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+1242,Software,False,False,True,,Software,0.5469563877728097,149,Software,0.5469563877728097,Application Support,Software,Application Support,auto_routed,
+1080,O365,False,False,True,,O365,0.43456894820150965,121,O365,0.43456894820150965,Collaboration Support,,,needs_review,below_threshold
+1425,Active Directory,False,False,True,,Active Directory,0.4842322649374835,195,Active Directory,0.4842322649374835,Identity and Access,,,needs_review,below_threshold
+187,EOL,False,True,True,,Support general,0.4628076504111265,603,Support general,0.4628076504111265,IT Service Desk,,,needs_review,below_threshold
+947,Software,False,False,True,,Support general,0.40233984978164894,189,Support general,0.40233984978164894,IT Service Desk,,,needs_review,below_threshold
+868,Support general,False,False,True,,Support general,0.51191730187625,118,Support general,0.51191730187625,IT Service Desk,Support general,IT Service Desk,auto_routed,
+883,O365,False,False,True,,O365,0.47080118201123605,144,O365,0.47080118201123605,Collaboration Support,,,needs_review,below_threshold
+237,Fileservice,False,False,True,,Fileservice,0.9416304396452915,376,Fileservice,0.9416304396452915,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+1145,O365,False,False,True,,O365,0.4337574327532833,145,O365,0.4337574327532833,Collaboration Support,,,needs_review,below_threshold
+1300,Support general,False,False,True,,Support general,0.6914879376887851,142,Support general,0.6914879376887851,IT Service Desk,Support general,IT Service Desk,auto_routed,
+974,Support general,False,True,True,,Support general,0.6855033087237491,139,Support general,0.6855033087237491,IT Service Desk,Support general,IT Service Desk,auto_routed,
+5039,Fileservice,False,False,True,,Fileservice,0.9533382706385367,448,Fileservice,0.9533382706385367,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
+665,O365,False,False,True,,O365,0.49805737413674567,125,O365,0.49805737413674567,Collaboration Support,,,needs_review,below_threshold
+2096,Support general,False,False,True,,Support general,0.831510082250328,910,Support general,0.831510082250328,IT Service Desk,Support general,IT Service Desk,auto_routed,
+892,Active Directory,False,True,True,,Support general,0.4199354953401511,88,Support general,0.4199354953401511,IT Service Desk,,,needs_review,below_threshold
+1417,Active Directory,False,False,True,,Support general,0.4561732963025355,84,Support general,0.4561732963025355,IT Service Desk,,,needs_review,below_threshold
+1888,Fileservice,False,False,True,,Fileservice,0.9690039275632021,401,Fileservice,0.9690039275632021,Infrastructure Support,Fileservice,Infrastructure Support,auto_routed,
